@@ -11,8 +11,67 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=001",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=001"
+  },
+  "2": {
+   "official_name": "Phillip Fox",
+   "district": "002",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-4285",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=002"
+  },
+  "4": {
+   "official_name": "Keith Gudehus",
+   "district": "004",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3644",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=004"
+  },
+  "5": {
+   "official_name": "Roth McElvain",
+   "district": "005",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3613",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=005"
+  },
+  "6": {
+   "official_name": "Kelly Gatts",
+   "district": "006",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-6566",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=006"
+  },
+  "7": {
+   "official_name": "Jeremy Clevenger",
+   "district": "007",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2917",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=007"
   },
   "8": {
    "official_name": "Josh Hurlbert",
@@ -24,8 +83,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=008",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=008"
   },
   "9": {
    "official_name": "Dean Van Schoiack",
@@ -37,8 +95,55 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=009",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=009"
+  },
+  "10": {
+   "official_name": "Paul Gatewood",
+   "district": "010",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-9755",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=010"
+  },
+  "11": {
+   "official_name": "Taylor Crouse",
+   "district": "011",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3643",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=011"
+  },
+  "12": {
+   "official_name": "Tracey Steele",
+   "district": "012",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-9760",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=012"
+  },
+  "13": {
+   "official_name": "John Elliott",
+   "district": "013",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-6593",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=013"
   },
   "14": {
    "official_name": "Ashley Aune",
@@ -50,8 +155,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=014",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=014"
   },
   "15": {
    "official_name": "Ken Jamison",
@@ -63,21 +167,43 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=015",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=015"
+  },
+  "16": {
+   "official_name": "Dan Kinate",
+   "district": "016",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-9458",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=016"
+  },
+  "17": {
+   "official_name": "Susan Hoisington",
+   "district": "017",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-1218",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=017"
   },
   "18": {
    "official_name": "Eric Woods",
    "district": "018",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 107, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-D, Jefferson City MO 65101",
    "phone": "573-751-2199",
    "email": "Eric.Woods@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2367",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=018",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=018"
   },
   "19": {
    "official_name": "Wick Thomas",
@@ -89,21 +215,31 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=019",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=019"
+  },
+  "20": {
+   "official_name": "Jeff Spicer",
+   "district": "020",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3674",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=020"
   },
   "21": {
    "official_name": "Will Jobe",
    "district": "021",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-F, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-A, Jefferson City MO 65101",
    "phone": "573-751-5701",
    "email": "Will.Jobe@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2482",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=021",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=021"
   },
   "22": {
    "official_name": "Yolanda Young",
@@ -115,8 +251,31 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=022",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=022"
+  },
+  "23": {
+   "official_name": "Tony Van Trece",
+   "district": "023",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-0538",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=023"
+  },
+  "24": {
+   "official_name": "Kevin Garner",
+   "district": "024",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-4485",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=024"
   },
   "25": {
    "official_name": "Pattie Mansur",
@@ -128,8 +287,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=025",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=025"
   },
   "26": {
    "official_name": "Tiffany Price",
@@ -141,8 +299,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=026",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=026"
   },
   "27": {
    "official_name": "Melissa Douglas",
@@ -154,8 +311,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=027",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=027"
   },
   "28": {
    "official_name": "Donna Barnes",
@@ -167,8 +323,55 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=028",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=028"
+  },
+  "29": {
+   "official_name": "Tedi Rowland",
+   "district": "029",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3623",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=029"
+  },
+  "30": {
+   "official_name": "Kevin Grover",
+   "district": "030",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-0907",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=030"
+  },
+  "31": {
+   "official_name": "Justin Geiser",
+   "district": "031",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-8636",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=031"
+  },
+  "32": {
+   "official_name": "Mike Todd",
+   "district": "032",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-8636",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=032"
   },
   "33": {
    "official_name": "Carolyn Caton",
@@ -180,8 +383,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=033",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=033"
   },
   "34": {
    "official_name": "Kemp Strickler",
@@ -193,8 +395,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=034",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=034"
+  },
+  "35": {
+   "official_name": "Michael Scott",
+   "district": "035",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-1459",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=035"
   },
   "36": {
    "official_name": "Anthony Ealy",
@@ -206,8 +419,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=036",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=036"
+  },
+  "37": {
+   "official_name": "Karissa Varga",
+   "district": "037",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-0238",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=037"
   },
   "38": {
    "official_name": "Martin Jacobs",
@@ -219,8 +443,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=038",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=038"
   },
   "39": {
    "official_name": "Mark Meirath",
@@ -232,8 +455,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=039",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=039"
   },
   "40": {
    "official_name": "Chad Perkins",
@@ -245,8 +467,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=040",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=040"
   },
   "41": {
    "official_name": "Doyle Justus",
@@ -258,8 +479,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=041",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=041"
   },
   "42": {
    "official_name": "Jeff Myers",
@@ -271,8 +491,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=042",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=042"
+  },
+  "43": {
+   "official_name": "Brendan Webber",
+   "district": "043",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3649",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=043"
   },
   "44": {
    "official_name": "John Martin",
@@ -284,8 +515,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=044",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=044"
   },
   "45": {
    "official_name": "Kathy Steinhoff",
@@ -297,8 +527,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=045",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=045"
   },
   "46": {
    "official_name": "David Tyson Smith",
@@ -310,8 +539,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=046",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=046"
   },
   "47": {
    "official_name": "Adrian Plank",
@@ -323,8 +551,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=047",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=047"
   },
   "48": {
    "official_name": "Tim Taylor",
@@ -336,8 +563,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=048",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=048"
   },
   "49": {
    "official_name": "Jim Schulte",
@@ -349,21 +575,43 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=049",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=049"
   },
   "50": {
    "official_name": "Gregg Bush",
    "district": "050",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-E, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 106-B, Jefferson City MO 65101",
    "phone": "573-751-2134",
    "email": "Gregg.Bush@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2492",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=050",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=050"
+  },
+  "51": {
+   "official_name": "Stephanie Gooden",
+   "district": "051",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2204",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=051"
+  },
+  "52": {
+   "official_name": "Israel Baeza",
+   "district": "052",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-9774",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=052"
   },
   "53": {
    "official_name": "Terry Thompson",
@@ -375,8 +623,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=053",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=053"
   },
   "54": {
    "official_name": "Brandon Phelps",
@@ -388,8 +635,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=054",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=054"
   },
   "55": {
    "official_name": "Bill Irwin",
@@ -401,8 +647,31 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=055",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=055"
+  },
+  "56": {
+   "official_name": "Staci Czar",
+   "district": "056",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2175",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=056"
+  },
+  "57": {
+   "official_name": "Matt Sergent",
+   "district": "057",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3971",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=057"
   },
   "58": {
    "official_name": "Willard Haley",
@@ -414,8 +683,31 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=058",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=058"
+  },
+  "59": {
+   "official_name": "Carrie Tergin",
+   "district": "059",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-0665",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=059"
+  },
+  "60": {
+   "official_name": "Suzanne Luther",
+   "district": "060",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2412",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=060"
   },
   "61": {
    "official_name": "Bruce Sassmann",
@@ -427,8 +719,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=061",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=061"
   },
   "62": {
    "official_name": "Sherri Gallick",
@@ -440,8 +731,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=062",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=062"
+  },
+  "63": {
+   "official_name": "Tony Lovasco",
+   "district": "063",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CC, Jefferson City MO 65101",
+   "phone": "",
+   "email": "Tony.Lovasco@house.mo.gov",
+   "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2077",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=063"
   },
   "64": {
    "official_name": "Deanna Self",
@@ -453,21 +755,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=064",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=064"
   },
   "65": {
    "official_name": "Wendy L. Hausman",
    "district": "065",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 408-A, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 303-A, Jefferson City MO 65101",
    "phone": "573-751-3717",
    "email": "Wendy.Hausman@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2360",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=065",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=065"
   },
   "66": {
    "official_name": "Marlene Terry",
@@ -479,8 +779,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=066",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=066"
   },
   "67": {
    "official_name": "Tonya Rush",
@@ -492,8 +791,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=067",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=067"
   },
   "68": {
    "official_name": "Kem Smith",
@@ -505,8 +803,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=068",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=068"
   },
   "69": {
    "official_name": "Scott Miller",
@@ -518,8 +815,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=069",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=069"
   },
   "70": {
    "official_name": "Stephanie Boykin",
@@ -531,8 +827,43 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=070",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=070"
+  },
+  "71": {
+   "official_name": "Nicole Greer",
+   "district": "071",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-4183",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=071"
+  },
+  "72": {
+   "official_name": "Patrick Wroblewski",
+   "district": "072",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-1832",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=072"
+  },
+  "73": {
+   "official_name": "Kennedy Moore",
+   "district": "073",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-0855",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=073"
   },
   "74": {
    "official_name": "Marla Smith",
@@ -544,8 +875,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=074",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=074"
   },
   "75": {
    "official_name": "Chanel Mosley",
@@ -557,8 +887,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=075",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=075"
   },
   "76": {
    "official_name": "Marlon Anderson",
@@ -570,8 +899,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=076",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=076"
   },
   "77": {
    "official_name": "Kimberly-Ann Collins",
@@ -583,8 +911,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=077",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=077"
   },
   "78": {
    "official_name": "Marty Joe Murray",
@@ -596,8 +923,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=078",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=078"
+  },
+  "79": {
+   "official_name": "Rachel D'Souza",
+   "district": "079",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-6800",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=079"
   },
   "80": {
    "official_name": "Elizabeth Fuchs",
@@ -609,8 +947,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=080",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=080"
   },
   "82": {
    "official_name": "Nick Kimble",
@@ -622,8 +959,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=082",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=082"
   },
   "83": {
    "official_name": "Ray Reed",
@@ -635,8 +971,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=083",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=083"
   },
   "84": {
    "official_name": "Del Taylor",
@@ -648,8 +983,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=084",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=084"
   },
   "85": {
    "official_name": "Yolonda Fountain Henderson",
@@ -661,8 +995,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=085",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=085"
   },
   "86": {
    "official_name": "Jeff Hales",
@@ -674,8 +1007,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=086",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=086"
   },
   "87": {
    "official_name": "Connie Steinmetz",
@@ -687,21 +1019,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=087",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=087"
   },
   "88": {
    "official_name": "Holly Jones",
    "district": "088",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 203-B, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 205, Jefferson City MO 65101",
    "phone": "573-751-7535",
    "email": "Holly.Jones@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2388",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=088",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=088"
   },
   "89": {
    "official_name": "George Hruza",
@@ -713,21 +1043,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=089",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=089"
   },
   "90": {
    "official_name": "Mark Boyko",
    "district": "090",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-K, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-B, Jefferson City MO 65101",
    "phone": "573-751-4069",
    "email": "Mark.Boyko@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2477",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=090",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=090"
   },
   "91": {
    "official_name": "Jo Doll",
@@ -739,8 +1067,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=091",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=091"
   },
   "92": {
    "official_name": "Michael Burton",
@@ -752,8 +1079,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=092",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=092"
   },
   "93": {
    "official_name": "Bridget Walsh Moore",
@@ -765,8 +1091,55 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=093",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=093"
+  },
+  "94": {
+   "official_name": "Cathy \"Cat\" Summers",
+   "district": "094",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3719",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=094"
+  },
+  "95": {
+   "official_name": "Bob Mahacek",
+   "district": "095",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3762",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=095"
+  },
+  "96": {
+   "official_name": "Matt Vitale",
+   "district": "096",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2150",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=096"
+  },
+  "97": {
+   "official_name": "David Robertson",
+   "district": "097",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3751",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=097"
   },
   "98": {
    "official_name": "Jaclyn Zimmermann",
@@ -778,8 +1151,43 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=098",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=098"
+  },
+  "99": {
+   "official_name": "Tori Schafer",
+   "district": "099",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-3859",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=099"
+  },
+  "100": {
+   "official_name": "Mary Ann Perkins",
+   "district": "100",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-9765",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=100"
+  },
+  "101": {
+   "official_name": "Paul Lentz",
+   "district": "101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-1247",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=101"
   },
   "102": {
    "official_name": "Richard West",
@@ -791,8 +1199,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=102",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=102"
   },
   "103": {
    "official_name": "Dave Hinman",
@@ -804,8 +1211,43 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=103",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=103"
+  },
+  "104": {
+   "official_name": "Tara Murray",
+   "district": "104",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "573-751-2250",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=104"
+  },
+  "105": {
+   "official_name": "Cat Clayton",
+   "district": "105",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=105"
+  },
+  "106": {
+   "official_name": "Jewel Kelly",
+   "district": "106",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=106"
   },
   "107": {
    "official_name": "Mark Matthiesen",
@@ -817,8 +1259,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=107",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=107"
   },
   "108": {
    "official_name": "Mike Costlow",
@@ -830,8 +1271,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=108",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=108"
   },
   "109": {
    "official_name": "John Simmons",
@@ -843,8 +1283,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=109",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=109"
+  },
+  "110": {
+   "official_name": "Niles Stephens",
+   "district": "110",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=110"
   },
   "111": {
    "official_name": "Cecelie Williams",
@@ -856,8 +1307,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=111",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=111"
+  },
+  "112": {
+   "official_name": "Ed Callahan",
+   "district": "112",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=112"
   },
   "113": {
    "official_name": "Phil Amato",
@@ -869,8 +1331,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=113",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=113"
+  },
+  "114": {
+   "official_name": "Ann Moloney",
+   "district": "114",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=114"
   },
   "115": {
    "official_name": "Bill Lucas",
@@ -882,8 +1355,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=115",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=115"
+  },
+  "116": {
+   "official_name": "Jason Green",
+   "district": "116",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=116"
   },
   "117": {
    "official_name": "Becky Laubinger",
@@ -895,8 +1379,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=117",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=117"
+  },
+  "118": {
+   "official_name": "Amy DeClue",
+   "district": "118",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=118"
   },
   "119": {
    "official_name": "Brad Banderman",
@@ -908,8 +1403,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=119",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=119"
   },
   "120": {
    "official_name": "John Hewkin",
@@ -921,8 +1415,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=120",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=120"
+  },
+  "121": {
+   "official_name": "Keith Pritchard",
+   "district": "121",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=121"
   },
   "122": {
    "official_name": "Tara Peters",
@@ -934,8 +1439,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=122",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=122"
   },
   "123": {
    "official_name": "Jeff Vernetti",
@@ -947,8 +1451,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=123",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=123"
+  },
+  "124": {
+   "official_name": "Kevin Onstott",
+   "district": "124",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=124"
   },
   "125": {
    "official_name": "Dane Diehl",
@@ -960,8 +1475,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=125",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=125"
   },
   "126": {
    "official_name": "Jim Kalberloh",
@@ -973,21 +1487,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=126",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=126"
   },
   "127": {
-   "official_name": "Ann Kelley",
+   "official_name": "Brenden Kelley",
    "district": "127",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 401-B, Jefferson City MO 65101",
-   "phone": "573-751-2165",
-   "email": "Ann.Kelley@house.mo.gov",
-   "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2051",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=127",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=127"
   },
   "128": {
    "official_name": "Christopher Warwick",
@@ -999,8 +1511,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=128",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=128"
+  },
+  "129": {
+   "official_name": "Will Worsham",
+   "district": "129",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=129"
   },
   "130": {
    "official_name": "Bishop Davidson",
@@ -1012,8 +1535,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=130",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=130"
   },
   "131": {
    "official_name": "Bill Owen",
@@ -1025,34 +1547,55 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=131",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=131"
   },
   "132": {
    "official_name": "Jeremy Dean",
    "district": "132",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 103-BB, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-B, Jefferson City MO 65101",
    "phone": "573-751-3795",
    "email": "Jeremy.Dean@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2521",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=132",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=132"
+  },
+  "133": {
+   "official_name": "Katelyn Zach",
+   "district": "133",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=133"
   },
   "134": {
    "official_name": "Alex Riley",
    "district": "134",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 302-A, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 308, Jefferson City MO 65101",
    "phone": "573-751-2210",
    "email": "Alex.Riley@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2232",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=134",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=134"
+  },
+  "135": {
+   "official_name": "John Chiles",
+   "district": "135",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=135"
   },
   "136": {
    "official_name": "Stephanie Hein",
@@ -1064,8 +1607,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=136",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=136"
   },
   "137": {
    "official_name": "Darin Chappell",
@@ -1077,8 +1619,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=137",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=137"
   },
   "138": {
    "official_name": "Burt Whaley",
@@ -1090,8 +1631,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=138",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=138"
   },
   "139": {
    "official_name": "Bob Titus",
@@ -1103,8 +1643,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=139",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=139"
   },
   "140": {
    "official_name": "Jamie Ray Gragg",
@@ -1116,8 +1655,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=140",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=140"
   },
   "141": {
    "official_name": "Melissa Schmidt",
@@ -1129,8 +1667,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=141",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=141"
+  },
+  "142": {
+   "official_name": "Jeff Brown",
+   "district": "142",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=142"
   },
   "143": {
    "official_name": "Bennie Cook",
@@ -1142,8 +1691,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=143",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=143"
+  },
+  "144": {
+   "official_name": "Chris Dinkins",
+   "district": "144",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "Chris.Dinkins@house.mo.gov",
+   "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2022",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=144"
   },
   "145": {
    "official_name": "Bryant Wolfin",
@@ -1155,21 +1715,31 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=145",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=145"
+  },
+  "146": {
+   "official_name": "Lucas Green",
+   "district": "146",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=146"
   },
   "147": {
    "official_name": "John Voss",
    "district": "147",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 110-A, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 302-1, Jefferson City MO 65101",
    "phone": "573-751-1443",
    "email": "John.Voss@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2355",
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=147",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=147"
   },
   "148": {
    "official_name": "David Dolan",
@@ -1181,8 +1751,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=148",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=148"
+  },
+  "149": {
+   "official_name": "Scott Crumpecker",
+   "district": "149",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=149"
   },
   "150": {
    "official_name": "Cameron Parker",
@@ -1194,8 +1775,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=150",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=150"
   },
   "151": {
    "official_name": "Steve Jordan",
@@ -1207,8 +1787,19 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=151",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=151"
+  },
+  "152": {
+   "official_name": "Jeff Shawan",
+   "district": "152",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 415-B, Jefferson City MO 65101",
+   "phone": "573-751-1066",
+   "email": "Jeff.Shawan@house.mo.gov",
+   "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2089",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=152"
   },
   "153": {
    "official_name": "Keith Elliott",
@@ -1220,8 +1811,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=153",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=153"
   },
   "154": {
    "official_name": "Lisa Durnell",
@@ -1233,8 +1823,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=154",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=154"
   },
   "155": {
    "official_name": "Matthew Overcast",
@@ -1246,8 +1835,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=155",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=155"
   },
   "156": {
    "official_name": "Brian Seitz",
@@ -1259,8 +1847,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=156",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=156"
   },
   "157": {
    "official_name": "Mitch Boggs",
@@ -1272,8 +1859,7 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=157",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=157"
   },
   "158": {
    "official_name": "Scott Cupps",
@@ -1285,8 +1871,55 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=158",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=158"
+  },
+  "159": {
+   "official_name": "Joel Mace",
+   "district": "159",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=159"
+  },
+  "160": {
+   "official_name": "Cheryle Perkins",
+   "district": "160",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=160"
+  },
+  "161": {
+   "official_name": "Louise Secker",
+   "district": "161",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=161"
+  },
+  "162": {
+   "official_name": "Roger Koch",
+   "district": "162",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "phone": "",
+   "email": "@house.mo.gov",
+   "photo": "",
+   "committees": [],
+   "bills": [],
+   "cosponsored": 0,
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=162"
   },
   "163": {
    "official_name": "Cathy Jo Loy",
@@ -1298,11 +1931,10 @@
    "committees": [],
    "bills": [],
    "cosponsored": 0,
-   "page": "https://house.mo.gov/MemberDetails.aspx?district=163",
-   "contact_from_session": "2026"
+   "page": "https://house.mo.gov/MemberDetails.aspx?district=163"
   }
  },
  "senate": {},
- "updated": "2026-11-24T11:02:47+00:00",
- "updated_display": "Nov 24, 2026"
+ "updated": "2026-12-01T12:26:59+00:00",
+ "updated_display": "Dec 1, 2026"
 }
