@@ -9,7 +9,53 @@
    "email": "Jeff.Farnan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2354",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 349",
+     "title": "Establishes the AI Accountability and Non-Personhood Act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB349&year=2027&code=R"
+    },
+    {
+     "id": "HB 350",
+     "title": "Creates provisions for artificial intelligence chatbot disclosures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB350&year=2027&code=R"
+    },
+    {
+     "id": "HB 351",
+     "title": "Modifies provisions relating to the Alzheimer's state plan task force",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB351&year=2027&code=R"
+    },
+    {
+     "id": "HB 352",
+     "title": "Creates provisions to allow real property owners repairing a fence to enter an adjoining property up to ten feet without liability for trespassing in emergency situations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB352&year=2027&code=R"
+    },
+    {
+     "id": "HB 353",
+     "title": "Modifies provisions relating to the scope of practice of optometry",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB353&year=2027&code=R"
+    },
+    {
+     "id": "HB 354",
+     "title": "Modifies provisions relating to state funds for regional planning commissions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB354&year=2027&code=R"
+    },
+    {
+     "id": "HB 355",
+     "title": "Removes the expiration date on the Uniform Small Wireless Facility Deployment Act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB355&year=2027&code=R"
+    },
+    {
+     "id": "HB 356",
+     "title": "Modifies provisions relating to motor vehicle safety inspections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB356&year=2027&code=R"
+    },
+    {
+     "id": "HB 357",
+     "title": "Creates provisions regulating the use of virtual fences for owners with cattle",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB357&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=001"
   },
@@ -18,7 +64,7 @@
    "district": "002",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-4285",
-   "email": "@house.mo.gov",
+   "email": "Phillip.Fox@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -30,7 +76,7 @@
    "district": "004",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3644",
-   "email": "@house.mo.gov",
+   "email": "Keith.Gudehus@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -42,7 +88,7 @@
    "district": "005",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3613",
-   "email": "@house.mo.gov",
+   "email": "Roth.McElvain@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -54,7 +100,7 @@
    "district": "006",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-6566",
-   "email": "@house.mo.gov",
+   "email": "Kelly.Gatts@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -66,7 +112,7 @@
    "district": "007",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2917",
-   "email": "@house.mo.gov",
+   "email": "Jeremy.Clevenger@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -93,7 +139,58 @@
    "email": "Dean.Vanschoiack@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2243",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 287",
+     "title": "Prohibits the sale of cell-cultured protein for human consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB287&year=2027&code=R"
+    },
+    {
+     "id": "HB 288",
+     "title": "Modifies provisions for eminent domain for utility purposes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB288&year=2027&code=R"
+    },
+    {
+     "id": "HB 289",
+     "title": "Creates new provisions for wind energy conversion systems",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB289&year=2027&code=R"
+    },
+    {
+     "id": "HB 290",
+     "title": "Modifies the offense of possession of unlawful items in a prison or jail",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB290&year=2027&code=R"
+    },
+    {
+     "id": "HB 291",
+     "title": "Establishes the \"Designated Health Care Decision-Maker Act\", which authorizes certain persons to make health care decisions for certain incapacitated persons",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB291&year=2027&code=R"
+    },
+    {
+     "id": "HB 292",
+     "title": "Allows nonvoting student representatives to serve on local school boards",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB292&year=2027&code=R"
+    },
+    {
+     "id": "HB 293",
+     "title": "Creates the offense of operation of a video lottery game terminal",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB293&year=2027&code=R"
+    },
+    {
+     "id": "HB 294",
+     "title": "Removes references to House and Senate bills in the Revised Statutes of Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB294&year=2027&code=R"
+    },
+    {
+     "id": "HB 318",
+     "title": "Modifies provisions relating to the state tax commission",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB318&year=2027&code=R"
+    },
+    {
+     "id": "HB 327",
+     "title": "Establishes provisions relating to access violations at a place of business",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB327&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=009"
   },
@@ -102,7 +199,7 @@
    "district": "010",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-9755",
-   "email": "@house.mo.gov",
+   "email": "Paul.Gatewood@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -114,7 +211,7 @@
    "district": "011",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3643",
-   "email": "@house.mo.gov",
+   "email": "Taylor.Crouse@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -126,7 +223,7 @@
    "district": "012",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-9760",
-   "email": "@house.mo.gov",
+   "email": "Tracey.Steele@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -138,7 +235,7 @@
    "district": "013",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-6593",
-   "email": "@house.mo.gov",
+   "email": "John.Elliot@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -165,7 +262,58 @@
    "email": "Ken.Jamison@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2479",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 234",
+     "title": "Requires schools that receive state funds to give students excused absences for attending scheduled elections with their parents",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB234&year=2027&code=R"
+    },
+    {
+     "id": "HB 235",
+     "title": "Designates February as miscarriage awareness month in Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB235&year=2027&code=R"
+    },
+    {
+     "id": "HB 236",
+     "title": "Adds a circuit judge to the seventh judicial circuit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB236&year=2027&code=R"
+    },
+    {
+     "id": "HB 237",
+     "title": "Modifies provisions relating to the appointment of commissioners in the seventh judicial circuit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB237&year=2027&code=R"
+    },
+    {
+     "id": "HJR 14",
+     "title": "Proposes a constitutional amendment prohibiting discrimination on the basis of sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR14&year=2027&code=R"
+    },
+    {
+     "id": "HJR 15",
+     "title": "Proposes a constitutional amendment that changes a valid marriage from a marriage between a man and a woman to two persons regardless of their genders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR15&year=2027&code=R"
+    },
+    {
+     "id": "HJR 16",
+     "title": "Proposes a constitutional amendment prohibiting discrimination on the basis of race",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR16&year=2027&code=R"
+    },
+    {
+     "id": "HJR 17",
+     "title": "Proposses a constitutional amendment prohibiting discrimination on the basis of sexual orientation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR17&year=2027&code=R"
+    },
+    {
+     "id": "HJR 18",
+     "title": "Proposes a constitutional amendment prohibiting discrimination on the basis of age",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR18&year=2027&code=R"
+    },
+    {
+     "id": "HJR 19",
+     "title": "Proposes a constitutional amendment prohibiting discrimination on the basis of disability",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR19&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=015"
   },
@@ -174,7 +322,7 @@
    "district": "016",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-9458",
-   "email": "@house.mo.gov",
+   "email": "Dan.Kinate@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -186,7 +334,7 @@
    "district": "017",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-1218",
-   "email": "@house.mo.gov",
+   "email": "Susan.Hoisington@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -213,7 +361,63 @@
    "email": "Wick.Thomas@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2480",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 308",
+     "title": "Repeals provisions that prohibit political subdivisions from adopting orders, ordinances, or regulations relating to firearms",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB308&year=2027&code=R"
+    },
+    {
+     "id": "HB 309",
+     "title": "Requires the secretary of state to provide all printed materials in Spanish, upon request",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB309&year=2027&code=R"
+    },
+    {
+     "id": "HB 310",
+     "title": "Repeals provisions prohibiting same sex marriages",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB310&year=2027&code=R"
+    },
+    {
+     "id": "HB 311",
+     "title": "Repeals the prohibition on municipal sanctuary policies",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB311&year=2027&code=R"
+    },
+    {
+     "id": "HB 312",
+     "title": "Modifies provisions relating to county and municipal jail visitation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB312&year=2027&code=R"
+    },
+    {
+     "id": "HB 313",
+     "title": "Modifies the required school year start date for school districts in which a charter school operates",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB313&year=2027&code=R"
+    },
+    {
+     "id": "HB 314",
+     "title": "Requires all rules and regulations for library programs receiving state funding to comply with the First Amendment",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB314&year=2027&code=R"
+    },
+    {
+     "id": "HB 315",
+     "title": "Modifies provisions relating to higher education tuition",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB315&year=2027&code=R"
+    },
+    {
+     "id": "HB 316",
+     "title": "Designates the Kansas City Current as the official soccer team of the state of Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB316&year=2027&code=R"
+    },
+    {
+     "id": "HB 317",
+     "title": "Repeals the state prohibition of local governments regulating paper and plastic bags",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB317&year=2027&code=R"
+    },
+    {
+     "id": "HJR 23",
+     "title": "Proposes a constitutional amendment providing that marriage exists only between individuals who are eighteen years of age or older",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR23&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=019"
   },
@@ -222,7 +426,7 @@
    "district": "020",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3674",
-   "email": "@house.mo.gov",
+   "email": "Jeff.Spicer@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -237,7 +441,38 @@
    "email": "Will.Jobe@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2482",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 253",
+     "title": "Prohibits railroads from operating trains exceeding eight thousand five hundred feet in total length on any main track or branch line",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB253&year=2027&code=R"
+    },
+    {
+     "id": "HB 254",
+     "title": "Requires a two-person crew minimum for railroad trains or light engines used in connection with the removal of freight",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB254&year=2027&code=R"
+    },
+    {
+     "id": "HB 255",
+     "title": "Requires certain personally identifying information to be redacted from reports or communications related to railroad incidents involving motor vehicles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB255&year=2027&code=R"
+    },
+    {
+     "id": "HB 256",
+     "title": "Establishes provisions relating to the reduction of certain criminal sentences of imprisonment",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB256&year=2027&code=R"
+    },
+    {
+     "id": "HJR 20",
+     "title": "Proposes a constitutional amendment relating to real property tax assessments",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR20&year=2027&code=R"
+    },
+    {
+     "id": "HJR 21",
+     "title": "Proposes a constitutional amendment that modifies provisions for continuing committees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR21&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=021"
   },
@@ -249,7 +484,28 @@
    "email": "Yolanda.Young@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2168",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 370",
+     "title": "Creates provisions relating to nutrition prescriptions issued by licensed health care providers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB370&year=2027&code=R"
+    },
+    {
+     "id": "HB 371",
+     "title": "Creates a new state holiday for election day and requires colleges and universities to close unless used as a polling place",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB371&year=2027&code=R"
+    },
+    {
+     "id": "HB 372",
+     "title": "Requires universal background checks for all sales or transfers of firearms",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB372&year=2027&code=R"
+    },
+    {
+     "id": "HB 373",
+     "title": "Authorizes a one-time pay increase for state employees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB373&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=022"
   },
@@ -258,7 +514,7 @@
    "district": "023",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-0538",
-   "email": "@house.mo.gov",
+   "email": "Tony.VanTrece@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -270,7 +526,7 @@
    "district": "024",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-4485",
-   "email": "@house.mo.gov",
+   "email": "Kevin.Garner@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -285,7 +541,23 @@
    "email": "Pattie.Mansur@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2483",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 244",
+     "title": "Authorizes the board of trustees of an urban library district to change the dates of the fiscal year",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB244&year=2027&code=R"
+    },
+    {
+     "id": "HB 245",
+     "title": "Modifies provisions related to the \"Donated Food\" food pantry tax credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB245&year=2027&code=R"
+    },
+    {
+     "id": "HB 246",
+     "title": "Creates provisions relating to artificial intelligence in mental health",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB246&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=025"
   },
@@ -297,7 +569,38 @@
    "email": "Tiffany.Price@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2484",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 302",
+     "title": "Establishes a registry of persistent domestic violence offenders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB302&year=2027&code=R"
+    },
+    {
+     "id": "HB 303",
+     "title": "Establishes provisions relating to evictions during extreme weather conditions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB303&year=2027&code=R"
+    },
+    {
+     "id": "HB 304",
+     "title": "Modifies provisions relating to agents of landlords",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB304&year=2027&code=R"
+    },
+    {
+     "id": "HB 305",
+     "title": "Prevents financial exploitation of seniors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB305&year=2027&code=R"
+    },
+    {
+     "id": "HB 306",
+     "title": "Authorizes a sales tax exemption for supplies needed to care for infants",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB306&year=2027&code=R"
+    },
+    {
+     "id": "HB 374",
+     "title": "Modifies the offense of filing false documents",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB374&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=026"
   },
@@ -321,7 +624,33 @@
    "email": "Donna.Barnes@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2486",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 223",
+     "title": "Changes the age when a person may be excused from serving on a petit and grand jury",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB223&year=2027&code=R"
+    },
+    {
+     "id": "HB 224",
+     "title": "Expands the definition of special victim to include sports officials at a sporting event",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB224&year=2027&code=R"
+    },
+    {
+     "id": "HB 225",
+     "title": "Changes the age when a person may serve on a petit and grand jury",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB225&year=2027&code=R"
+    },
+    {
+     "id": "HB 226",
+     "title": "Establishes the offenses of harassment of a school or recreation athletic official and entry or remaining on site of a school or recreation athletic contest after being forbidden",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB226&year=2027&code=R"
+    },
+    {
+     "id": "HB 227",
+     "title": "Modifies provisions for removing voters from rolls",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB227&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=028"
   },
@@ -330,7 +659,7 @@
    "district": "029",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3623",
-   "email": "@house.mo.gov",
+   "email": "Tedi.Rowland@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -342,7 +671,7 @@
    "district": "030",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-0907",
-   "email": "@house.mo.gov",
+   "email": "Kevin.Grover@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -354,7 +683,7 @@
    "district": "031",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-8636",
-   "email": "@house.mo.gov",
+   "email": "Justin.Geiser@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -366,7 +695,7 @@
    "district": "032",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-8636",
-   "email": "@house.mo.gov",
+   "email": "Mike.Todd@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -381,7 +710,38 @@
    "email": "Carolyn.Caton@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2488",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 266",
+     "title": "Creates provisions relating to insurance coverage of orthotic, prosthetic, and complex rehabilitation technology devices",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB266&year=2027&code=R"
+    },
+    {
+     "id": "HB 267",
+     "title": "Requires driver's license applicants who are required to take the road skills test to successfully complete an online road safety course prior to taking the road skills test",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB267&year=2027&code=R"
+    },
+    {
+     "id": "HB 268",
+     "title": "Prohibits the possession and sale of certain mitragynine-derived products",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB268&year=2027&code=R"
+    },
+    {
+     "id": "HB 269",
+     "title": "Authorizes a political subdivision to distribute surplus or unneeded supplies or property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB269&year=2027&code=R"
+    },
+    {
+     "id": "HB 270",
+     "title": "Creates provisions relating to the licensing of radon industry professionals and businesses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB270&year=2027&code=R"
+    },
+    {
+     "id": "HB 271",
+     "title": "Modifies sunshine fee provisions for geographical information system data",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB271&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=033"
   },
@@ -393,7 +753,18 @@
    "email": "Kemp.Strickler@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2358",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 285",
+     "title": "Modifies provisions relating to the calculation of income tax, repealing income tax subtractions for certain capital gains",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB285&year=2027&code=R"
+    },
+    {
+     "id": "HB 286",
+     "title": "Allows for three weeks of no-excuse absentee voting",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB286&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=034"
   },
@@ -402,7 +773,7 @@
    "district": "035",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-1459",
-   "email": "@house.mo.gov",
+   "email": "Michael.Scott@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -426,7 +797,7 @@
    "district": "037",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-0238",
-   "email": "@house.mo.gov",
+   "email": "Karissa.Varga@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -498,7 +869,7 @@
    "district": "043",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3649",
-   "email": "@house.mo.gov",
+   "email": "Brendan.Webber@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -513,7 +884,23 @@
    "email": "John.Martin@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2491",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 262",
+     "title": "Modifies provisions relating to gender transition procedures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB262&year=2027&code=R"
+    },
+    {
+     "id": "HB 263",
+     "title": "Modifies the duties of the state auditor relating to reporting of improper governmental activities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB263&year=2027&code=R"
+    },
+    {
+     "id": "HB 264",
+     "title": "Modifies provisions governing mailed notice to sewer district customers with unpaid charges",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB264&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=044"
   },
@@ -525,14 +912,45 @@
    "email": "Kathy.Steinhoff@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2361",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 238",
+     "title": "Modifies provisions relating to access to and possession of firearms by children and other unauthorized persons",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB238&year=2027&code=R"
+    },
+    {
+     "id": "HB 239",
+     "title": "Creates provisions that allow for transfer of utility service to a spouse of the account holder without additional fees under certain circumstances",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB239&year=2027&code=R"
+    },
+    {
+     "id": "HB 240",
+     "title": "Establishes provisions providing teachers with immunity if the teacher intervenes in incidents involving violence",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB240&year=2027&code=R"
+    },
+    {
+     "id": "HB 241",
+     "title": "Repeals provisions authorizing the establishment of charter schools in Boone County",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB241&year=2027&code=R"
+    },
+    {
+     "id": "HB 242",
+     "title": "Establishes the \"Missouri Integrated Safe Driving Program\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB242&year=2027&code=R"
+    },
+    {
+     "id": "HB 243",
+     "title": "Adds additional options for photo identification needed to vote",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB243&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=045"
   },
   "46": {
    "official_name": "David Tyson Smith",
    "district": "046",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-H, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-B, Jefferson City MO 65101",
    "phone": "573-751-9753",
    "email": "David.Smith@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2290",
@@ -549,7 +967,33 @@
    "email": "Adrian.Plank@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2395",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 210",
+     "title": "Designates barbecue sauce produced by Show-Me BAR-B-Q Sauce as the \"Official Barbecue Sauce of the state of Missouri\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB210&year=2027&code=R"
+    },
+    {
+     "id": "HB 211",
+     "title": "Establishes certain requirements relating to the operation of autonomous vehicles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB211&year=2027&code=R"
+    },
+    {
+     "id": "HB 212",
+     "title": "Prohibits state contracts with certain telecommunications companies",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB212&year=2027&code=R"
+    },
+    {
+     "id": "HB 213",
+     "title": "Repeals the state prohibition of local governments regulating paper and plastic bags",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB213&year=2027&code=R"
+    },
+    {
+     "id": "HB 214",
+     "title": "Modifies provisions relating to smoking regulations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB214&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=047"
   },
@@ -594,7 +1038,7 @@
    "district": "051",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2204",
-   "email": "@house.mo.gov",
+   "email": "Stephanie.Gooden@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -606,7 +1050,7 @@
    "district": "052",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-9774",
-   "email": "@house.mo.gov",
+   "email": "Israel.Baeza@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -633,7 +1077,23 @@
    "email": "Brandon.Phelps@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2494",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 295",
+     "title": "Modifies provisions relating to infectious disease exposure notification",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB295&year=2027&code=R"
+    },
+    {
+     "id": "HB 296",
+     "title": "Establishes and modifies provisions relating to assault on a health care provider",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB296&year=2027&code=R"
+    },
+    {
+     "id": "HB 297",
+     "title": "Creates the \"Missouri Disabled Veterans' Dependents Tuition Waiver\" to provide college tuition waivers for the children, stepchildren, and spouses of certain veterans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB297&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=054"
   },
@@ -645,7 +1105,53 @@
    "email": "Bill.Irwin@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2495",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 31",
+     "title": "Establishes provisions providing teachers with immunity if the teacher intervenes in incidents involving violence",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB31&year=2027&code=R"
+    },
+    {
+     "id": "HB 32",
+     "title": "Changes the laws regarding the foreign ownership of real property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB32&year=2027&code=R"
+    },
+    {
+     "id": "HB 33",
+     "title": "Requires school districts to display the Ten Commandments in each instructional building in the school district",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB33&year=2027&code=R"
+    },
+    {
+     "id": "HB 34",
+     "title": "Establishes the offense of permitting a public nuisance",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB34&year=2027&code=R"
+    },
+    {
+     "id": "HB 35",
+     "title": "Modifies provisions relating to driver's licenses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB35&year=2027&code=R"
+    },
+    {
+     "id": "HB 36",
+     "title": "Modifies provisions relating to administrative investigations and questioning of law enforcement officers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB36&year=2027&code=R"
+    },
+    {
+     "id": "HB 37",
+     "title": "Allows the general assembly, the house, and the senate to employ capitol security officers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB37&year=2027&code=R"
+    },
+    {
+     "id": "HB 38",
+     "title": "Authorizes the board of trustees of an urban library district to change the dates of the fiscal year",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB38&year=2027&code=R"
+    },
+    {
+     "id": "HJR 1",
+     "title": "Proposes an amendment to the Constitution of Missouri to allow political subdivisions to increase the rate or the purpose of local sales taxes upon approval by the voters",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR1&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=055"
   },
@@ -654,7 +1160,7 @@
    "district": "056",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2175",
-   "email": "@house.mo.gov",
+   "email": "Staci.Czar@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -666,7 +1172,7 @@
    "district": "057",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3971",
-   "email": "@house.mo.gov",
+   "email": "Matt.Sergent@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -681,7 +1187,43 @@
    "email": "Willard.Haley@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2221",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 71",
+     "title": "Modifies the total cost of living adjustments for members of the Public School Retirement System and the Public Education Employee Retirement System",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB71&year=2027&code=R"
+    },
+    {
+     "id": "HB 72",
+     "title": "Exempts purchasers of certain dyed diesel fuel from the requirement to file a Form 149 Sales/Use Tax Exemption Certificate",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB72&year=2027&code=R"
+    },
+    {
+     "id": "HB 73",
+     "title": "Allows real property owners building a fence to enter an adjoining property up to ten feet without liability for trespassing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB73&year=2027&code=R"
+    },
+    {
+     "id": "HB 74",
+     "title": "Creates provisions relating to tracking of firearms purchases by financial institutions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB74&year=2027&code=R"
+    },
+    {
+     "id": "HB 75",
+     "title": "Modifies provisions relating to cosmetology",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB75&year=2027&code=R"
+    },
+    {
+     "id": "HB 76",
+     "title": "Creates provisions relating to nuclear energy projects",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB76&year=2027&code=R"
+    },
+    {
+     "id": "HB 77",
+     "title": "Allows electrical corporations to charge for services based on the costs of certain construction work in progress",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB77&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=058"
   },
@@ -690,7 +1232,7 @@
    "district": "059",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-0665",
-   "email": "@house.mo.gov",
+   "email": "Carrie.Tergin@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -702,7 +1244,7 @@
    "district": "060",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2412",
-   "email": "@house.mo.gov",
+   "email": "Suzanne.Luther@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -717,7 +1259,48 @@
    "email": "Bruce.Sassmann@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2222",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 78",
+     "title": "Requires an applicant for a seed permit or renewal of a seed permit to include an affidavit that prohibits the sale of certain nonnative invasive plants",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB78&year=2027&code=R"
+    },
+    {
+     "id": "HB 79",
+     "title": "Modifies provisions relating to the sentencing of persons under nineteen years of age",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB79&year=2027&code=R"
+    },
+    {
+     "id": "HB 80",
+     "title": "Authorizes a transient guest tax for any revenue purpose in the city of Gasconade",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB80&year=2027&code=R"
+    },
+    {
+     "id": "HB 81",
+     "title": "Requires the department of natural resources to use at least ten percent of any moneys appropriated for the Rock Island Trail State Park to address adjacent landowner concerns",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB81&year=2027&code=R"
+    },
+    {
+     "id": "HB 82",
+     "title": "Requires the Missouri driver's license written examination to be administered in English and prohibits the use of translators",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB82&year=2027&code=R"
+    },
+    {
+     "id": "HB 83",
+     "title": "Modifies the time limitations for prosecutions for abuse or neglect of a child",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB83&year=2027&code=R"
+    },
+    {
+     "id": "HB 84",
+     "title": "Modifies provisions relating to the memorial highway designation process",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB84&year=2027&code=R"
+    },
+    {
+     "id": "HJR 5",
+     "title": "Proposes a constitutional amendment that modifies term limits for members of the general assembly",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR5&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=061"
   },
@@ -729,7 +1312,53 @@
    "email": "Sherri.Gallick@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2359",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 201",
+     "title": "Modifies provisions related to county collector-treasurers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB201&year=2027&code=R"
+    },
+    {
+     "id": "HB 202",
+     "title": "Establishes provisions relating to a cause of action for producing obscene or child sexual abuse material",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB202&year=2027&code=R"
+    },
+    {
+     "id": "HB 203",
+     "title": "Establishes the \"Missouri Integrated Safe Driving Program\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB203&year=2027&code=R"
+    },
+    {
+     "id": "HB 204",
+     "title": "Modifies provisions relating to compensation of county collectors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB204&year=2027&code=R"
+    },
+    {
+     "id": "HB 205",
+     "title": "Requires school districts to provide instruction in cursive writing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB205&year=2027&code=R"
+    },
+    {
+     "id": "HB 206",
+     "title": "Establishes the \"Esthetics Licensure Compact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB206&year=2027&code=R"
+    },
+    {
+     "id": "HB 207",
+     "title": "Modifies provisions relating to the approval duration of prior authorizations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB207&year=2027&code=R"
+    },
+    {
+     "id": "HB 208",
+     "title": "Modifies provisions relating to redeeming property after delinquent taxes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB208&year=2027&code=R"
+    },
+    {
+     "id": "HB 209",
+     "title": "Modifies provisions relating to electronic communications",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB209&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=062"
   },
@@ -737,7 +1366,7 @@
    "official_name": "Tony Lovasco",
    "district": "063",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CC, Jefferson City MO 65101",
-   "phone": "",
+   "phone": "573-751-1460",
    "email": "Tony.Lovasco@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2077",
    "committees": [],
@@ -789,7 +1418,53 @@
    "email": "Tonya.Rush@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2497",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 359",
+     "title": "Establishes an animal abuse offender registry",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB359&year=2027&code=R"
+    },
+    {
+     "id": "HB 360",
+     "title": "Designates August twenty-seventh each year as \"Crystal Lynn Foundation Day\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB360&year=2027&code=R"
+    },
+    {
+     "id": "HB 361",
+     "title": "Establishes the \"Credit Fairness and Financial Opportunity Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB361&year=2027&code=R"
+    },
+    {
+     "id": "HB 362",
+     "title": "Requires school districts to provide \"period products\" at no cost in charter schools and public middle and high schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB362&year=2027&code=R"
+    },
+    {
+     "id": "HB 363",
+     "title": "Modifies provisions governing mental health efforts in public schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB363&year=2027&code=R"
+    },
+    {
+     "id": "HB 364",
+     "title": "Modifies provisions relating to the practice of makeup application",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB364&year=2027&code=R"
+    },
+    {
+     "id": "HB 365",
+     "title": "Creates provisions relating to temporary real estate salesperson licenses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB365&year=2027&code=R"
+    },
+    {
+     "id": "HB 366",
+     "title": "Establishes provisions requiring genetic testing at birth for paternity and child support purposes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB366&year=2027&code=R"
+    },
+    {
+     "id": "HB 367",
+     "title": "Creates provisions relating to limitations on the use of artificial intelligence in health insurance utilization reviews",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB367&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=067"
   },
@@ -801,7 +1476,33 @@
    "email": "Kem.Smith@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2498",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 328",
+     "title": "Modifies provisions governing student attendance data reported for school accreditation processes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB328&year=2027&code=R"
+    },
+    {
+     "id": "HB 329",
+     "title": "Provides for mileage reimbursements for dual enrollment courses for college credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB329&year=2027&code=R"
+    },
+    {
+     "id": "HB 330",
+     "title": "Promotes DEI initiatives in public institutions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB330&year=2027&code=R"
+    },
+    {
+     "id": "HB 331",
+     "title": "Modifies provisions relating to age for school entry",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB331&year=2027&code=R"
+    },
+    {
+     "id": "HB 332",
+     "title": "Establishes additional requirements for computer science courses in schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB332&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=068"
   },
@@ -813,7 +1514,48 @@
    "email": "Scott.Miller@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2499",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 125",
+     "title": "Establishes procedures for school districts to test for gifted students",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB125&year=2027&code=R"
+    },
+    {
+     "id": "HB 126",
+     "title": "Establishes the \"AI Nonsentience and Responsibility Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB126&year=2027&code=R"
+    },
+    {
+     "id": "HB 127",
+     "title": "Allows a person to bring a cause of action against another person or entity for damages for failing to state certain content is generated or modified using artificial intelligence",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB127&year=2027&code=R"
+    },
+    {
+     "id": "HB 128",
+     "title": "Changes provisions relating to motor vehicle liability insurance coverage",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB128&year=2027&code=R"
+    },
+    {
+     "id": "HB 129",
+     "title": "Establishes provisions relating to companion chatbots",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB129&year=2027&code=R"
+    },
+    {
+     "id": "HB 130",
+     "title": "Modifies provisions governing the seizure of property for tax delinquencies",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB130&year=2027&code=R"
+    },
+    {
+     "id": "HB 131",
+     "title": "Modifies provisions relating to exemptions from minimum wage",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB131&year=2027&code=R"
+    },
+    {
+     "id": "HB 132",
+     "title": "Modifies the minimum wage and overtime administrative complaint process, establishing additional requirements for employees filing certain employment complaints",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB132&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=069"
   },
@@ -834,7 +1576,7 @@
    "district": "071",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-4183",
-   "email": "@house.mo.gov",
+   "email": "Nicole.Greer@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -846,7 +1588,7 @@
    "district": "072",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-1832",
-   "email": "@house.mo.gov",
+   "email": "Patrick.Wroblewski@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -858,7 +1600,7 @@
    "district": "073",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-0855",
-   "email": "@house.mo.gov",
+   "email": "Kennedy.Moore@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -873,7 +1615,18 @@
    "email": "Marla.Smith@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2501",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 346",
+     "title": "Modifies provisions relating to payments of real and personal property taxes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB346&year=2027&code=R"
+    },
+    {
+     "id": "HB 347",
+     "title": "Makes election day a state holiday",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB347&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=074"
   },
@@ -921,7 +1674,53 @@
    "email": "Marty.Murray@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2503",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 117",
+     "title": "Modifies and establishes provisions relating to the safety and welfare of children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB117&year=2027&code=R"
+    },
+    {
+     "id": "HB 118",
+     "title": "Creates provisions relating to access to fertility treatment",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB118&year=2027&code=R"
+    },
+    {
+     "id": "HB 119",
+     "title": "Establishes the \"Missouri Artificial Intelligence Surveillance Accountability and Civil Liberties Protection Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB119&year=2027&code=R"
+    },
+    {
+     "id": "HB 120",
+     "title": "Creates the \"Artificial Intelligence Data Center Environmental Accountability Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB120&year=2027&code=R"
+    },
+    {
+     "id": "HB 121",
+     "title": "Requires the department of elementary and secondary education to develop a curriculum on personal finance to be used by school districts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB121&year=2027&code=R"
+    },
+    {
+     "id": "HB 122",
+     "title": "Creates provisions relating to workplace violence prevention in health care settings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB122&year=2027&code=R"
+    },
+    {
+     "id": "HB 123",
+     "title": "Modifies provisions relating to barber licensure",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB123&year=2027&code=R"
+    },
+    {
+     "id": "HB 369",
+     "title": "Creates and modifies provisions relating to the protection of certain individuals affected by digital media",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB369&year=2027&code=R"
+    },
+    {
+     "id": "HJR 7",
+     "title": "Proposes a constitutional amendment that modifies term limits for members of the general assembly",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR7&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=078"
   },
@@ -930,7 +1729,7 @@
    "district": "079",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-6800",
-   "email": "@house.mo.gov",
+   "email": "Rachel.DSouza@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -981,14 +1780,25 @@
    "email": "Del.Taylor@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2400",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 115",
+     "title": "Prohibits certain individuals from possessing a firearm due to domestic violence",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB115&year=2027&code=R"
+    },
+    {
+     "id": "HB 116",
+     "title": "Modifies provisions relating to the allocation of certain nonresident income tax revenues",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB116&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=084"
   },
   "85": {
    "official_name": "Yolonda Fountain Henderson",
    "district": "085",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-G, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115--E, Jefferson City MO 65101",
    "phone": "573-751-4468",
    "email": "Yolonda.FountainHend@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2385",
@@ -1000,7 +1810,7 @@
   "86": {
    "official_name": "Jeff Hales",
    "district": "086",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-E, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-A, Jefferson City MO 65101",
    "phone": "573-751-4265",
    "email": "Jeff.Hales@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2507",
@@ -1029,19 +1839,81 @@
    "email": "Holly.Jones@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2388",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 265",
+     "title": "Establishes provisions relating to the ordering of additional parenting time when court-ordered parenting time has been denied",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB265&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=088"
   },
   "89": {
    "official_name": "George Hruza",
    "district": "089",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-G, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-F, Jefferson City MO 65101",
    "phone": "573-751-1544",
    "email": "George.Hruza@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2509",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 333",
+     "title": "Creates provisions relating to health insurance",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB333&year=2027&code=R"
+    },
+    {
+     "id": "HB 334",
+     "title": "Creates provisions relating to licensure of medical spas",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB334&year=2027&code=R"
+    },
+    {
+     "id": "HB 335",
+     "title": "Prohibits persons under eighteen years of age from using any tanning device of any tanning facility in this state",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB335&year=2027&code=R"
+    },
+    {
+     "id": "HB 336",
+     "title": "Extends the jet fuel sales tax exemption until 2043",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB336&year=2027&code=R"
+    },
+    {
+     "id": "HB 337",
+     "title": "Creates provisions relating to insurance coverage of biomarker testing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB337&year=2027&code=R"
+    },
+    {
+     "id": "HB 338",
+     "title": "Creates provisions relating to cost-sharing under health benefit plans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB338&year=2027&code=R"
+    },
+    {
+     "id": "HB 339",
+     "title": "Establishes provisions relating to school property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB339&year=2027&code=R"
+    },
+    {
+     "id": "HB 340",
+     "title": "Modifies the offense of disrupting a house of worship",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB340&year=2027&code=R"
+    },
+    {
+     "id": "HB 341",
+     "title": "Allows students to apply sunscreen at school",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB341&year=2027&code=R"
+    },
+    {
+     "id": "HB 342",
+     "title": "Creates provisions relating to artificial intelligence in health care",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB342&year=2027&code=R"
+    },
+    {
+     "id": "HB 348",
+     "title": "Creates provisions relating to staffing for emergency departments in hospitals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB348&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=089"
   },
@@ -1053,7 +1925,58 @@
    "email": "Mark.Boyko@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2477",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 276",
+     "title": "Prohibits certain transactions involving public utilities unless the Public Service Commission finds them to be in the public interest",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB276&year=2027&code=R"
+    },
+    {
+     "id": "HB 277",
+     "title": "Prohibits certain charges by public utilities to customers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB277&year=2027&code=R"
+    },
+    {
+     "id": "HB 278",
+     "title": "Repeals and modifies certain provisions relating to the regulation of public utilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB278&year=2027&code=R"
+    },
+    {
+     "id": "HB 279",
+     "title": "Creates provisions relating to public utilities employees' whistleblower protections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB279&year=2027&code=R"
+    },
+    {
+     "id": "HB 280",
+     "title": "Modifies provisions relating to utility colocation along highway corridors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB280&year=2027&code=R"
+    },
+    {
+     "id": "HB 281",
+     "title": "Establishes a five-year motor vehicle registration option for motor vehicles with a model year of manufacture that is less than six years old",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB281&year=2027&code=R"
+    },
+    {
+     "id": "HB 282",
+     "title": "Modifies provisions relating to citizenship and immigration status of certain driver's license holders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB282&year=2027&code=R"
+    },
+    {
+     "id": "HB 283",
+     "title": "Modifies provisions governing charter school compliance with educational requirements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB283&year=2027&code=R"
+    },
+    {
+     "id": "HB 284",
+     "title": "Changes the definition of a \"qualified school\" for purposes of the Missouri empowerment scholarship accounts program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB284&year=2027&code=R"
+    },
+    {
+     "id": "HJR 22",
+     "title": "Prohibits public utilities from charging for costs for construction in progress",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR22&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=090"
   },
@@ -1065,7 +1988,93 @@
    "email": "Jo.Doll@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2224",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 175",
+     "title": "Prohibits employers from discriminating in providing compensation based on gender for the same work",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB175&year=2027&code=R"
+    },
+    {
+     "id": "HB 176",
+     "title": "Requires private employers that provide paid family and medical leave to provide equivalent leave for adoption and fostering",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB176&year=2027&code=R"
+    },
+    {
+     "id": "HB 177",
+     "title": "Increases the penalties for the offense of animal abuse and establishes an animal abuse registry",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB177&year=2027&code=R"
+    },
+    {
+     "id": "HB 178",
+     "title": "Establishes the \"Sudden Cardiac Arrest Screening Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB178&year=2027&code=R"
+    },
+    {
+     "id": "HB 179",
+     "title": "Repeals the state prohibition of local governments regulating paper and plastic bags",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB179&year=2027&code=R"
+    },
+    {
+     "id": "HB 180",
+     "title": "Modifies provisions relating to corporal punishment in schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB180&year=2027&code=R"
+    },
+    {
+     "id": "HB 181",
+     "title": "Establishes provisions relating to immigration enforcement",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB181&year=2027&code=R"
+    },
+    {
+     "id": "HB 182",
+     "title": "Prohibits noncompete clauses in physician employment contracts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB182&year=2027&code=R"
+    },
+    {
+     "id": "HB 183",
+     "title": "Increases the penalties for the offense of animal abuse",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB183&year=2027&code=R"
+    },
+    {
+     "id": "HB 184",
+     "title": "Creates provisions relating to perinatal care",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB184&year=2027&code=R"
+    },
+    {
+     "id": "HB 185",
+     "title": "Creates provisions relating to emergency contraception for victims of sexual assault",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB185&year=2027&code=R"
+    },
+    {
+     "id": "HB 186",
+     "title": "Creates provisions relating to pharmacists' authority to dispense insulin",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB186&year=2027&code=R"
+    },
+    {
+     "id": "HB 187",
+     "title": "Modifies the offense of littering",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB187&year=2027&code=R"
+    },
+    {
+     "id": "HB 188",
+     "title": "Establishes the offense of unlawful dog tethering or chaining",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB188&year=2027&code=R"
+    },
+    {
+     "id": "HB 189",
+     "title": "Modifies provisions relating to trial procedures for murder in the first degree",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB189&year=2027&code=R"
+    },
+    {
+     "id": "HB 190",
+     "title": "Establishes the \"Gun Theft Prevention Act\", which creates requirements for licensed firearm dealers to protect their inventory from theft",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB190&year=2027&code=R"
+    },
+    {
+     "id": "HB 191",
+     "title": "Establishes a requirement for a prescription medication course in Missouri high schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB191&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=091"
   },
@@ -1077,7 +2086,13 @@
    "email": "Michael.Burton@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2225",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 358",
+     "title": "Prohibits the use of any glyphosate or any insecticide belonging to the neonicotinoid class of pesticides",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB358&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=092"
   },
@@ -1098,7 +2113,7 @@
    "district": "094",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3719",
-   "email": "@house.mo.gov",
+   "email": "Cat.Summers@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1110,7 +2125,7 @@
    "district": "095",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3762",
-   "email": "@house.mo.gov",
+   "email": "Bob.Mahacek@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1122,7 +2137,7 @@
    "district": "096",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2150",
-   "email": "@house.mo.gov",
+   "email": "Matt.Vitale@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1134,7 +2149,7 @@
    "district": "097",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3751",
-   "email": "@house.mo.gov",
+   "email": "David.Robertson@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1158,7 +2173,7 @@
    "district": "099",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-3859",
-   "email": "@house.mo.gov",
+   "email": "Tori.Schafer@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1170,7 +2185,7 @@
    "district": "100",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-9765",
-   "email": "@house.mo.gov",
+   "email": "MaryAnn.Perkins@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1182,7 +2197,7 @@
    "district": "101",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-1247",
-   "email": "@house.mo.gov",
+   "email": "Paul.Lentz@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1209,7 +2224,18 @@
    "email": "Dave.Hinman@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2357",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 258",
+     "title": "Modifies provisions relating to advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB258&year=2027&code=R"
+    },
+    {
+     "id": "HB 259",
+     "title": "Changes amount of the fee a political subdivision may impose for water service line repair or replacement",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB259&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=103"
   },
@@ -1218,7 +2244,7 @@
    "district": "104",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
    "phone": "573-751-2250",
-   "email": "@house.mo.gov",
+   "email": "Tara.Murray@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1229,8 +2255,8 @@
    "official_name": "Cat Clayton",
    "district": "105",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-2949",
+   "email": "Cat.Clayton@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1241,8 +2267,8 @@
    "official_name": "Jewel Kelly",
    "district": "106",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-1452",
+   "email": "Jewel.Kelly@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1257,7 +2283,38 @@
    "email": "Mark.Matthiesen@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=1937",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 161",
+     "title": "Changes the percentage of the cap on the inflationary growth factor for the assessment growth of real or personal property occurring within a political subdivision",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB161&year=2027&code=R"
+    },
+    {
+     "id": "HB 162",
+     "title": "Exempts portable solar generation devices from public service commission regulations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB162&year=2027&code=R"
+    },
+    {
+     "id": "HB 163",
+     "title": "Requires the office of childhood to design and develop placards that include a QR code containing a link to a child care facility's complaint investigations and inspection reports",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB163&year=2027&code=R"
+    },
+    {
+     "id": "HB 164",
+     "title": "Changes the definition of \"qualified student\" for the Missouri Empowerment Scholarship Accounts Program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB164&year=2027&code=R"
+    },
+    {
+     "id": "HB 165",
+     "title": "Allows election challengers to be present any time ballots are being cast",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB165&year=2027&code=R"
+    },
+    {
+     "id": "HB 166",
+     "title": "Modifies provisions relating to employment benefits for first responders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB166&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=107"
   },
@@ -1269,7 +2326,93 @@
    "email": "Mike.Costlow@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2514",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 146",
+     "title": "Modifies provisions relating to firearm silencers and short-barreled rifles or shotguns",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB146&year=2027&code=R"
+    },
+    {
+     "id": "HB 147",
+     "title": "Creates provisions for detachment from a water district for certain customers in certain circumstances",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB147&year=2027&code=R"
+    },
+    {
+     "id": "HB 148",
+     "title": "Modifies provisions relating to unlawful discriminatory practices",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB148&year=2027&code=R"
+    },
+    {
+     "id": "HB 149",
+     "title": "Modifies provisions relating to transportation network companies and establishes the offense of impersonating a transportation network company driver",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB149&year=2027&code=R"
+    },
+    {
+     "id": "HB 150",
+     "title": "Modifies exemptions to the sunshine law",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB150&year=2027&code=R"
+    },
+    {
+     "id": "HB 151",
+     "title": "Exempts certain salvage title applicants from examination requirements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB151&year=2027&code=R"
+    },
+    {
+     "id": "HB 152",
+     "title": "Modifies certain provisions relating to the renewable energy",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB152&year=2027&code=R"
+    },
+    {
+     "id": "HB 153",
+     "title": "Places restrictions on political subdivisions and homeowners' associations with respect to prohibitions against ownership or pasturing of non-nuisance domesticated animals for consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB153&year=2027&code=R"
+    },
+    {
+     "id": "HB 154",
+     "title": "Modifies Supreme Court Rule 33.01 relating to conditions of release from custody in criminal proceedings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB154&year=2027&code=R"
+    },
+    {
+     "id": "HB 155",
+     "title": "Enacts provisions relating to firearm privacy",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB155&year=2027&code=R"
+    },
+    {
+     "id": "HB 156",
+     "title": "Creates provisions relating to firearm hold agreements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB156&year=2027&code=R"
+    },
+    {
+     "id": "HB 157",
+     "title": "Creates provisions relating to firearms discrimination",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB157&year=2027&code=R"
+    },
+    {
+     "id": "HB 158",
+     "title": "Establishes provisions regulating the display of flags at public buildings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB158&year=2027&code=R"
+    },
+    {
+     "id": "HB 159",
+     "title": "Establishes the \"Defend the Guard Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB159&year=2027&code=R"
+    },
+    {
+     "id": "HB 160",
+     "title": "Modifies provisions relating to electronic communications",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB160&year=2027&code=R"
+    },
+    {
+     "id": "HJR 10",
+     "title": "Proposes a constitutional amendment granting homestead and personal property tax exemptions to certain veterans proportional to the veteran's disability rating",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR10&year=2027&code=R"
+    },
+    {
+     "id": "HJR 11",
+     "title": "Proposes a constitutional amendment to assert the right of parents to participate in and direct the education of their children free from government interference",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR11&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=108"
   },
@@ -1289,8 +2432,8 @@
    "official_name": "Niles Stephens",
    "district": "110",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-0562",
+   "email": "Niles.Stephens@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1313,8 +2456,8 @@
    "official_name": "Ed Callahan",
    "district": "112",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-3607",
+   "email": "Ed.Callahan@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1324,7 +2467,7 @@
   "113": {
    "official_name": "Phil Amato",
    "district": "113",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-B, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 206-B, Jefferson City MO 65101",
    "phone": "573-751-2504",
    "email": "Phil.Amato@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2378",
@@ -1337,8 +2480,8 @@
    "official_name": "Ann Moloney",
    "district": "114",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-4451",
+   "email": "Ann.Moloney@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1353,7 +2496,33 @@
    "email": "Bill.Lucas@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2516",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 230",
+     "title": "Establishes the \"Missouri Domestic Abuse Offender Registration and Accountability Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB230&year=2027&code=R"
+    },
+    {
+     "id": "HB 231",
+     "title": "Establishes provisions relating to child safety on motorcycles and motortricycles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB231&year=2027&code=R"
+    },
+    {
+     "id": "HB 232",
+     "title": "Modifies provisions relating to time limitations for certain sexual offenses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB232&year=2027&code=R"
+    },
+    {
+     "id": "HJR 12",
+     "title": "Proposes a constitutional amendment relating to property tax exemptions for certain disabled veterans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR12&year=2027&code=R"
+    },
+    {
+     "id": "HJR 13",
+     "title": "Proposes a constitutional amendment that authorizes a real property tax exemption for certain senior citizens",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR13&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=115"
   },
@@ -1361,8 +2530,8 @@
    "official_name": "Jason Green",
    "district": "116",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-3455",
+   "email": "Jason.Green@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1385,11 +2554,32 @@
    "official_name": "Amy DeClue",
    "district": "118",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-2398",
+   "email": "Amy.DeClue@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 298",
+     "title": "Modifies provisions relating to advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB298&year=2027&code=R"
+    },
+    {
+     "id": "HB 299",
+     "title": "Requires ballot language to be written at or below an eighth-grade reading level",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB299&year=2027&code=R"
+    },
+    {
+     "id": "HB 300",
+     "title": "Creates new provisions relating to elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB300&year=2027&code=R"
+    },
+    {
+     "id": "HB 301",
+     "title": "Modifies provisions governing the seizure of property for tax delinquencies",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB301&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=118"
   },
@@ -1401,7 +2591,23 @@
    "email": "Brad.Banderman@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2379",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 273",
+     "title": "Adds an associate circuit judge in the twentieth judicial circuit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB273&year=2027&code=R"
+    },
+    {
+     "id": "HB 274",
+     "title": "Modifies provisions for elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB274&year=2027&code=R"
+    },
+    {
+     "id": "HB 275",
+     "title": "Modifies and creates new provisions relating to utilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB275&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=119"
   },
@@ -1413,7 +2619,13 @@
    "email": "John.Hewkin@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2518",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 257",
+     "title": "Establishes the Dentist and Dental Hygienist Compact",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB257&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=120"
   },
@@ -1421,8 +2633,8 @@
    "official_name": "Keith Pritchard",
    "district": "121",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-3834",
+   "email": "Keith.Pritchard@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1437,7 +2649,23 @@
    "email": "Tara.Peters@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2394",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 112",
+     "title": "Creates provisions relating to artificial intelligence in mental health",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB112&year=2027&code=R"
+    },
+    {
+     "id": "HB 113",
+     "title": "Creates provisions relating to insurance coverage of prescription drugs for advanced metastatic cancer",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB113&year=2027&code=R"
+    },
+    {
+     "id": "HB 114",
+     "title": "Establishes the \"Hope for Missouri Patients Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB114&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=122"
   },
@@ -1449,7 +2677,48 @@
    "email": "Jeff.Vernetti@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2519",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 320",
+     "title": "Establishes rules to govern contracts between contractors, subcontractors, and other parties to construction contracts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB320&year=2027&code=R"
+    },
+    {
+     "id": "HB 321",
+     "title": "Creates provisions for electrical choice and competition",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB321&year=2027&code=R"
+    },
+    {
+     "id": "HB 322",
+     "title": "Modifies provisions relating to the classification of certain residential real property used for short-term rentals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB322&year=2027&code=R"
+    },
+    {
+     "id": "HB 323",
+     "title": "Modifies provisions relating to enforcement of laws relating the use of electronic communication devices",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB323&year=2027&code=R"
+    },
+    {
+     "id": "HB 324",
+     "title": "Modifies provisions of the \"Show MO Act\" tax credit for qualified motion media production projects",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB324&year=2027&code=R"
+    },
+    {
+     "id": "HB 325",
+     "title": "Establishes the \"Restricting Egregious Scalping Against Live Entertainment Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB325&year=2027&code=R"
+    },
+    {
+     "id": "HB 326",
+     "title": "Authorizes a sales and use tax exemption for campground rentals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB326&year=2027&code=R"
+    },
+    {
+     "id": "HB 368",
+     "title": "Prohibits the use of automated traffic enforcement systems and the use of automated license plate readers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB368&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=123"
   },
@@ -1457,8 +2726,8 @@
    "official_name": "Kevin Onstott",
    "district": "124",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-3604",
+   "email": "Kevin.Onstott@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1485,7 +2754,13 @@
    "email": "Jim.Kalberloh@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2229",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 233",
+     "title": "Modifies provisions relating to purchasers of grain",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB233&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=126"
   },
@@ -1493,8 +2768,8 @@
    "official_name": "Brenden Kelley",
    "district": "127",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-2165",
+   "email": "Brenden.Kelley@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1517,11 +2792,27 @@
    "official_name": "Will Worsham",
    "district": "129",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-1167",
+   "email": "Will.Worsham@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 343",
+     "title": "Modifies and establishes provisions relating to the practice of law",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB343&year=2027&code=R"
+    },
+    {
+     "id": "HB 344",
+     "title": "Modifies monetary limits for certain courts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB344&year=2027&code=R"
+    },
+    {
+     "id": "HB 345",
+     "title": "Modifies provisions relating to unlawful use of weapons",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB345&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=129"
   },
@@ -1565,8 +2856,8 @@
    "official_name": "Katelyn Zach",
    "district": "133",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-0136",
+   "email": "Katelyn.Zach@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1589,8 +2880,8 @@
    "official_name": "John Chiles",
    "district": "135",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-9809",
+   "email": "John.Chiles@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1629,7 +2920,33 @@
    "email": "Burt.Whaley@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2522",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 141",
+     "title": "Creates provisions governing geoengineering, weather modification, and cloud seeding",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB141&year=2027&code=R"
+    },
+    {
+     "id": "HB 142",
+     "title": "Designates the city of Galena as the \"Y-Bridge Capital\" for the state of Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB142&year=2027&code=R"
+    },
+    {
+     "id": "HB 143",
+     "title": "Modifies provisions relating to gender transition procedures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB143&year=2027&code=R"
+    },
+    {
+     "id": "HB 144",
+     "title": "Establishes the \"Anti-Red Flag Gun Seizure Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB144&year=2027&code=R"
+    },
+    {
+     "id": "HB 145",
+     "title": "Modifies provisions for political subdivisions to elect to cover certain employees as public safety personnel",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB145&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=138"
   },
@@ -1653,7 +2970,78 @@
    "email": "JamieRay.Gragg@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2386",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 124",
+     "title": "Establishes provisions relating to fatherhood engagement",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB124&year=2027&code=R"
+    },
+    {
+     "id": "HB 134",
+     "title": "Modifies provisions relating to gender transition procedures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB134&year=2027&code=R"
+    },
+    {
+     "id": "HB 167",
+     "title": "Changes the law regarding primary elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB167&year=2027&code=R"
+    },
+    {
+     "id": "HB 172",
+     "title": "Moves all local elections to the primary election day",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB172&year=2027&code=R"
+    },
+    {
+     "id": "HB 173",
+     "title": "Modifies requirements for county political party committee candidates",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB173&year=2027&code=R"
+    },
+    {
+     "id": "HB 192",
+     "title": "Establishes provisions relating to adult live performances",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB192&year=2027&code=R"
+    },
+    {
+     "id": "HB 200",
+     "title": "Enacts provisions governing the social transition of children in schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB200&year=2027&code=R"
+    },
+    {
+     "id": "HB 228",
+     "title": "Modifies the candidate filing closing date",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB228&year=2027&code=R"
+    },
+    {
+     "id": "HB 229",
+     "title": "Establishes provisions requiring community service to be served by a parent who denies the other parent court-ordered parenting time",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB229&year=2027&code=R"
+    },
+    {
+     "id": "HB 247",
+     "title": "Establishes the \"Daylight Saving as New Standard Time Pact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB247&year=2027&code=R"
+    },
+    {
+     "id": "HB 248",
+     "title": "Designates cashew chicken as the official dish of the state of Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB248&year=2027&code=R"
+    },
+    {
+     "id": "HB 260",
+     "title": "Modifies provisions relating to the protection of children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB260&year=2027&code=R"
+    },
+    {
+     "id": "HB 261",
+     "title": "Establishes the \"Respiratory Care Interstate Compact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB261&year=2027&code=R"
+    },
+    {
+     "id": "HB 272",
+     "title": "Requires utility companies with more than twenty-five percent foreign ownership to divest by December 31, 2041",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB272&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=140"
   },
@@ -1673,8 +3061,8 @@
    "official_name": "Jeff Brown",
    "district": "142",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-1490",
+   "email": "Jeff.Brown@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1689,7 +3077,28 @@
    "email": "Bennie.Cook@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2235",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 108",
+     "title": "Designates Texas County as the largest county in the state",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB108&year=2027&code=R"
+    },
+    {
+     "id": "HB 109",
+     "title": "Modifies guidelines for student participation in athletic contests organized by sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB109&year=2027&code=R"
+    },
+    {
+     "id": "HB 110",
+     "title": "Modifies provisions relating to workers' compensation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB110&year=2027&code=R"
+    },
+    {
+     "id": "HB 111",
+     "title": "Modifies the offense of keeping a dangerous dog",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB111&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=143"
   },
@@ -1697,7 +3106,7 @@
    "official_name": "Chris Dinkins",
    "district": "144",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
+   "phone": "573-751-2112",
    "email": "Chris.Dinkins@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2022",
    "committees": [],
@@ -1721,8 +3130,8 @@
    "official_name": "Lucas Green",
    "district": "146",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-6662",
+   "email": "Lucas.Green@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1737,7 +3146,53 @@
    "email": "John.Voss@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2355",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 215",
+     "title": "Modifies provisions relating to separate bank escrow accounts maintained by brokers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB215&year=2027&code=R"
+    },
+    {
+     "id": "HB 216",
+     "title": "Changes the definition of \"qualified student\" for the Missouri Empowerment Scholarship Accounts Program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB216&year=2027&code=R"
+    },
+    {
+     "id": "HB 217",
+     "title": "Modifies provisions relating to programs offered by public institutions of higher education",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB217&year=2027&code=R"
+    },
+    {
+     "id": "HB 218",
+     "title": "Modifies provisions relating to judges",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB218&year=2027&code=R"
+    },
+    {
+     "id": "HB 219",
+     "title": "Modifies provisions of the \"Donated Food\" food pantry tax credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB219&year=2027&code=R"
+    },
+    {
+     "id": "HB 220",
+     "title": "Modifies provisions relating to workers' compensation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB220&year=2027&code=R"
+    },
+    {
+     "id": "HB 221",
+     "title": "Modifies the offense of misuse of official information",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB221&year=2027&code=R"
+    },
+    {
+     "id": "HB 222",
+     "title": "Establishes the \"Unemployment Administration Adjustment Fund\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB222&year=2027&code=R"
+    },
+    {
+     "id": "HB 319",
+     "title": "Modifies provisions relating to nursing education programs",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB319&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=147"
   },
@@ -1749,7 +3204,48 @@
    "email": "David.Dolan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2526",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 168",
+     "title": "Provides that a grandparent shall be given priority if it is in the best interest of the child to be placed in the custody of a third party",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB168&year=2027&code=R"
+    },
+    {
+     "id": "HB 169",
+     "title": "Modifies provisions relating to expert witnesses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB169&year=2027&code=R"
+    },
+    {
+     "id": "HB 170",
+     "title": "Modifies provisions relating to wrongful death actions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB170&year=2027&code=R"
+    },
+    {
+     "id": "HB 171",
+     "title": "Allows graduates of certain programs to petition the court for limited driving privileges",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB171&year=2027&code=R"
+    },
+    {
+     "id": "HB 249",
+     "title": "Changes provisions relating to judicial proceedings involving juveniles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB249&year=2027&code=R"
+    },
+    {
+     "id": "HB 250",
+     "title": "Creates a battery collection and recycling program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB250&year=2027&code=R"
+    },
+    {
+     "id": "HB 251",
+     "title": "Adds Cole County to the territorial jurisdiction of the eastern district court of appeals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB251&year=2027&code=R"
+    },
+    {
+     "id": "HB 252",
+     "title": "Modifies provisions relating to venue for certain actions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB252&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=148"
   },
@@ -1757,8 +3253,8 @@
    "official_name": "Scott Crumpecker",
    "district": "149",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-4085",
+   "email": "Scott.Crumpecker@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1785,7 +3281,48 @@
    "email": "Steve.Jordan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2527",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 39",
+     "title": "Modifies the senior citizens property tax relief \"circuit breaker\" income tax credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB39&year=2027&code=R"
+    },
+    {
+     "id": "HB 40",
+     "title": "Authorizes a county sales tax in Bollinger County for county purposes upon voter approval",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB40&year=2027&code=R"
+    },
+    {
+     "id": "HB 41",
+     "title": "Creates provisions governing geoengineering, weather modification, and cloud seeding",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB41&year=2027&code=R"
+    },
+    {
+     "id": "HB 42",
+     "title": "Requires the disclosure of insect-derived ingredients in food for human consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB42&year=2027&code=R"
+    },
+    {
+     "id": "HB 43",
+     "title": "Prohibits the sale of insect protein for human consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB43&year=2027&code=R"
+    },
+    {
+     "id": "HB 44",
+     "title": "Requires certain personally identifying information to be redacted from reports or communications related to railroad incidents involving motor vehicles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB44&year=2027&code=R"
+    },
+    {
+     "id": "HB 45",
+     "title": "Prohibits railroads from operating trains exceeding eight thousand five hundred feet in total length on any main track or branch line",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB45&year=2027&code=R"
+    },
+    {
+     "id": "HB 46",
+     "title": "Requires a two-person crew minimum for railroad trains or light engines used in connection with the removal of freight",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB46&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=151"
   },
@@ -1793,11 +3330,22 @@
    "official_name": "Jeff Shawan",
    "district": "152",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room 415-B, Jefferson City MO 65101",
-   "phone": "573-751-1066",
+   "phone": "573-751-4039",
    "email": "Jeff.Shawan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2089",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 193",
+     "title": "Modifies and establishes provisions relating to animal abuse",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB193&year=2027&code=R"
+    },
+    {
+     "id": "HB 194",
+     "title": "Establishes requirements for physical copies of a municipal code a municipal clerk keeps on file",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB194&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=152"
   },
@@ -1833,7 +3381,143 @@
    "email": "Matthew.Overcast@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2530",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 47",
+     "title": "Modifies provisions relating to advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB47&year=2027&code=R"
+    },
+    {
+     "id": "HB 48",
+     "title": "Modifies provisions relating to the requirements for collaborative practice arrangements between physicians and advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB48&year=2027&code=R"
+    },
+    {
+     "id": "HB 49",
+     "title": "Repeals provisions relating to certificates of need",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB49&year=2027&code=R"
+    },
+    {
+     "id": "HB 50",
+     "title": "Modifies provisions relating to the Alzheimer's state plan task force",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB50&year=2027&code=R"
+    },
+    {
+     "id": "HB 51",
+     "title": "Creates provisions relating to state-accredited residency programs",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB51&year=2027&code=R"
+    },
+    {
+     "id": "HB 52",
+     "title": "Modifies provisions relating to advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB52&year=2027&code=R"
+    },
+    {
+     "id": "HB 53",
+     "title": "Modifies provisions relating to collaborative practice arrangements with physicians",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB53&year=2027&code=R"
+    },
+    {
+     "id": "HB 54",
+     "title": "Modifies provisions relating to the prescriptive authority of advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB54&year=2027&code=R"
+    },
+    {
+     "id": "HB 55",
+     "title": "Modifies provisions relating to alternative therapies and treatments, including psilocybin",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB55&year=2027&code=R"
+    },
+    {
+     "id": "HB 56",
+     "title": "Creates provisions relating to ibogaine treatment",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB56&year=2027&code=R"
+    },
+    {
+     "id": "HB 57",
+     "title": "Modifies provisions relating to cannabis and industrial hemp-derived consumable products",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB57&year=2027&code=R"
+    },
+    {
+     "id": "HB 58",
+     "title": "Establishes licensure requirements for military spouses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB58&year=2027&code=R"
+    },
+    {
+     "id": "HB 59",
+     "title": "Modifies the statute of limitations for personal injury claims and childhood sexual abuse, injury, or illness",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB59&year=2027&code=R"
+    },
+    {
+     "id": "HB 60",
+     "title": "Modifies provisions relating to the collateral source rule",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB60&year=2027&code=R"
+    },
+    {
+     "id": "HB 61",
+     "title": "Establishes provisions relating to double recovery of civil damages from a defendant and an insurer",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB61&year=2027&code=R"
+    },
+    {
+     "id": "HB 62",
+     "title": "Establishes provisions protecting transportation network companies from vicarious liability",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB62&year=2027&code=R"
+    },
+    {
+     "id": "HB 63",
+     "title": "Modifies provisions relating to actions for damages due to exposure to asbestos",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB63&year=2027&code=R"
+    },
+    {
+     "id": "HB 64",
+     "title": "Modifies provisions relating to products liability claims",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB64&year=2027&code=R"
+    },
+    {
+     "id": "HB 65",
+     "title": "Establishes the \"Missouri Pathways to Access and Success Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB65&year=2027&code=R"
+    },
+    {
+     "id": "HB 66",
+     "title": "Prohibits public institutions of higher education from accepting examination scores from testing entities that require disabled individuals to undergo comprehensive testing for disabilities that do not change over time",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB66&year=2027&code=R"
+    },
+    {
+     "id": "HB 67",
+     "title": "Places the burdens of proof and production on school districts in due process hearings for children with a disability",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB67&year=2027&code=R"
+    },
+    {
+     "id": "HB 68",
+     "title": "Establishes provisions for the resale of event tickets, including consumer protections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB68&year=2027&code=R"
+    },
+    {
+     "id": "HB 69",
+     "title": "Gives preferential treatment in state purchasing contracts to Missouri-grown agricultural products",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB69&year=2027&code=R"
+    },
+    {
+     "id": "HB 70",
+     "title": "Modifies provisions for the joint committee on administrative rules",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB70&year=2027&code=R"
+    },
+    {
+     "id": "HJR 2",
+     "title": "Proposes a constitutional amendment exempting from taxation certain real and personal property owned by former prisoners of war, veterans with a total service-connected disability, and Purple Heart recipients",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR2&year=2027&code=R"
+    },
+    {
+     "id": "HJR 3",
+     "title": "Proposes a constitutional amendment relating to products derived from cannabis plants",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR3&year=2027&code=R"
+    },
+    {
+     "id": "HJR 4",
+     "title": "Proposes a constitutional amendment relating to health care professionals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR4&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=155"
   },
@@ -1845,7 +3529,133 @@
    "email": "Brian.Seitz@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2240",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 85",
+     "title": "Modifies provisions relating to the rights of unborn children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB85&year=2027&code=R"
+    },
+    {
+     "id": "HB 86",
+     "title": "Modifies provisions relating to abortion, including the importation and distribution of drugs used to induce abortions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB86&year=2027&code=R"
+    },
+    {
+     "id": "HB 87",
+     "title": "Modifies provisions governing tourism taxes in Branson",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB87&year=2027&code=R"
+    },
+    {
+     "id": "HB 88",
+     "title": "Modifies provisions regarding sales taxes for resellers in Branson",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB88&year=2027&code=R"
+    },
+    {
+     "id": "HB 89",
+     "title": "Modifies provisions governing community improvement district duties",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB89&year=2027&code=R"
+    },
+    {
+     "id": "HB 90",
+     "title": "Establishes provisions that require any face-to-face interview regarding child abuse or neglect to be recorded",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB90&year=2027&code=R"
+    },
+    {
+     "id": "HB 91",
+     "title": "Establishes provisions relating to protest activities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB91&year=2027&code=R"
+    },
+    {
+     "id": "HB 92",
+     "title": "Modifies provisions relating to the direct shipping of alcoholic beverages",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB92&year=2027&code=R"
+    },
+    {
+     "id": "HB 93",
+     "title": "Prohibits health care providers from denying a child health care services based on the child's vaccination status",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB93&year=2027&code=R"
+    },
+    {
+     "id": "HB 94",
+     "title": "Requires lodging establishments to provide human trafficking awareness training to employees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB94&year=2027&code=R"
+    },
+    {
+     "id": "HB 95",
+     "title": "Establishes provisions relating to mental health evaluations upon arrest",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB95&year=2027&code=R"
+    },
+    {
+     "id": "HB 96",
+     "title": "Modifies provisions relating to gender transition procedures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB96&year=2027&code=R"
+    },
+    {
+     "id": "HB 97",
+     "title": "Prohibits homeowners' associations and other similar associations from infringing on the rights of concealed carry permit holders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB97&year=2027&code=R"
+    },
+    {
+     "id": "HB 98",
+     "title": "Modifies guidelines for student participation in athletic contests organized by sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB98&year=2027&code=R"
+    },
+    {
+     "id": "HB 99",
+     "title": "Requires public schools to provide free breakfasts and lunches to all students attending classes in such school",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB99&year=2027&code=R"
+    },
+    {
+     "id": "HB 100",
+     "title": "Establishes price transparency and fees for ticketing practices",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB100&year=2027&code=R"
+    },
+    {
+     "id": "HB 101",
+     "title": "Modifies the definition of abuse for purposes of provisions prohibiting abuse against persons receiving health care services through a medical assistance program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB101&year=2027&code=R"
+    },
+    {
+     "id": "HB 102",
+     "title": "Establishes the offense of exposing a minor to an adult live performance",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB102&year=2027&code=R"
+    },
+    {
+     "id": "HB 103",
+     "title": "Establishes the \"Act Against Abusive Accessible Design Premises Litigation\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB103&year=2027&code=R"
+    },
+    {
+     "id": "HB 104",
+     "title": "Establishes a right to repair for certain products",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB104&year=2027&code=R"
+    },
+    {
+     "id": "HB 105",
+     "title": "Modifies provisions relating to housing for persons in recovery from alcohol or drug abuse",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB105&year=2027&code=R"
+    },
+    {
+     "id": "HB 106",
+     "title": "Modifies provisions relating to compensation for services rendered in veteran benefits matters",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB106&year=2027&code=R"
+    },
+    {
+     "id": "HB 107",
+     "title": "Modifies provisions relating to training requirements for emergency medical technicians",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB107&year=2027&code=R"
+    },
+    {
+     "id": "HB 307",
+     "title": "Modifies provisions relating to the establishment of certain entertainment districts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB307&year=2027&code=R"
+    },
+    {
+     "id": "HJR 6",
+     "title": "Proposes a constitutiional amenment providing that retrospective laws may be enacted for civil childhood sexual abuse claims",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR6&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=156"
   },
@@ -1857,7 +3667,33 @@
    "email": "Mitch.Boggs@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2241",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 195",
+     "title": "Modifies a provision relating to liability for equine or livestock activities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2027&code=R"
+    },
+    {
+     "id": "HB 196",
+     "title": "Modifies provisions relating to the placement of any surveillance or game camera on private property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB196&year=2027&code=R"
+    },
+    {
+     "id": "HB 197",
+     "title": "Creates the telemarketing no-call list to protect businesses and residents from unwanted telephone solicitation including via call spoofing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB197&year=2027&code=R"
+    },
+    {
+     "id": "HB 198",
+     "title": "Provides for an appeal process when a social media platform suspends or disables a user’s account and for retrieval of the information",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB198&year=2027&code=R"
+    },
+    {
+     "id": "HB 199",
+     "title": "Imposes certain operating restrictions on wake boats",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB199&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=157"
   },
@@ -1877,8 +3713,8 @@
    "official_name": "Joel Mace",
    "district": "159",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-9801",
+   "email": "Joel.Mace@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1889,8 +3725,8 @@
    "official_name": "Cheryle Perkins",
    "district": "160",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-9781",
+   "email": "Cheryle.Perkins@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1901,8 +3737,8 @@
    "official_name": "Louise Secker",
    "district": "161",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-3791",
+   "email": "Louise.Secker@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1913,8 +3749,8 @@
    "official_name": "Roger Koch",
    "district": "162",
    "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
-   "phone": "",
-   "email": "@house.mo.gov",
+   "phone": "573-751-7082",
+   "email": "Roger.Koch@house.mo.gov",
    "photo": "",
    "committees": [],
    "bills": [],
@@ -1924,17 +3760,68 @@
   "163": {
    "official_name": "Cathy Jo Loy",
    "district": "163",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-F, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 206-A, Jefferson City MO 65101",
    "phone": "573-751-5458",
    "email": "Cathyjo.Loy@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2531",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 133",
+     "title": "Specifies that certain medical titles or specialty designations are reserved for the use of licensed physicians",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB133&year=2027&code=R"
+    },
+    {
+     "id": "HB 135",
+     "title": "Establishes the \"Missouri Religious Freedom Protection Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB135&year=2027&code=R"
+    },
+    {
+     "id": "HB 136",
+     "title": "Requires instruction on human sexuality and development in schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB136&year=2027&code=R"
+    },
+    {
+     "id": "HB 137",
+     "title": "Authorizes the establishment of a charter school in any school district",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB137&year=2027&code=R"
+    },
+    {
+     "id": "HB 138",
+     "title": "Establishes provisions relating to instructional methods in schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB138&year=2027&code=R"
+    },
+    {
+     "id": "HB 139",
+     "title": "Establishes provisions relating to parental rights",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB139&year=2027&code=R"
+    },
+    {
+     "id": "HB 140",
+     "title": "Modifies provisions relating to medication abortion",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB140&year=2027&code=R"
+    },
+    {
+     "id": "HB 174",
+     "title": "Creates, repeals, and modifies provisions relating to literacy of elementary school students",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB174&year=2027&code=R"
+    },
+    {
+     "id": "HJR 8",
+     "title": "Proposes a constitutional amendment relating to modification of the constitution",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR8&year=2027&code=R"
+    },
+    {
+     "id": "HJR 9",
+     "title": "Proposes a constitutional amendment changing how judges are selected to certain courts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR9&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=163"
   }
  },
  "senate": {},
- "updated": "2026-12-01T12:26:59+00:00",
- "updated_display": "Dec 1, 2026"
+ "updated": "2026-12-02T12:20:02+00:00",
+ "updated_display": "Dec 2, 2026"
 }
