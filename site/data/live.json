@@ -172,7 +172,7 @@
     },
     {
      "id": "HB 293",
-     "title": "Creates the offense of operation of a video lottery game terminal",
+     "title": "Creates the offense of operation of a video lottery terminal",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB293&year=2027&code=R"
     },
     {
@@ -413,6 +413,16 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB317&year=2027&code=R"
     },
     {
+     "id": "HB 384",
+     "title": "Authorizes the board of trustees of an urban library district to change the dates of the fiscal year",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB384&year=2027&code=R"
+    },
+    {
+     "id": "HB 385",
+     "title": "Abolishes the death penalty and specifies that any person sentenced to death must be sentenced to life imprisonment without parole",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB385&year=2027&code=R"
+    },
+    {
      "id": "HJR 23",
      "title": "Proposes a constitutional amendment providing that marriage exists only between individuals who are eighteen years of age or older",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR23&year=2027&code=R"
@@ -612,7 +622,18 @@
    "email": "Melissa.Douglas@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2485",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 380",
+     "title": "Modifies provisions relating to state identification cards for at-risk youth",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB380&year=2027&code=R"
+    },
+    {
+     "id": "HB 381",
+     "title": "Modifies provisions governing Missouri empowerment scholarship accounts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB381&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=027"
   },
@@ -649,6 +670,11 @@
      "id": "HB 227",
      "title": "Modifies provisions for removing voters from rolls",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB227&year=2027&code=R"
+    },
+    {
+     "id": "HB 383",
+     "title": "Increases the penalty for the unauthorized use of parking spaces designated for persons with disabilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB383&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -994,7 +1020,7 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB214&year=2027&code=R"
     }
    ],
-   "cosponsored": 0,
+   "cosponsored": 1,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=047"
   },
   "48": {
@@ -1029,7 +1055,13 @@
    "email": "Gregg.Bush@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2492",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 382",
+     "title": "Creates provisions relating to insurance coverage of preventative health care services",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB382&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=050"
   },
@@ -1065,7 +1097,18 @@
    "email": "Terry.Thompson@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2219",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 386",
+     "title": "Authorizes the cities of Lexington and Richmond to levy a sales tax whose revenues are dedicated to public safety, upon voter approval",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB386&year=2027&code=R"
+    },
+    {
+     "id": "HB 387",
+     "title": "Authorizes a transient guest tax for tourism purposes in Lexington and Richmond",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB387&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=053"
   },
@@ -1413,7 +1456,7 @@
   "67": {
    "official_name": "Tonya Rush",
    "district": "067",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-D, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 116-1, Jefferson City MO 65101",
    "phone": "573-751-2135",
    "email": "Tonya.Rush@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2497",
@@ -1739,7 +1782,7 @@
   "80": {
    "official_name": "Elizabeth Fuchs",
    "district": "080",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-H, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-H, Jefferson City MO 65101",
    "phone": "573-751-6736",
    "email": "Elizabeth.Fuchs@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2504",
@@ -1763,7 +1806,7 @@
   "83": {
    "official_name": "Ray Reed",
    "district": "083",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 103-BA, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 107-A, Jefferson City MO 65101",
    "phone": "573-751-2883",
    "email": "Ray.Reed@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2506",
@@ -1844,6 +1887,11 @@
      "id": "HB 265",
      "title": "Establishes provisions relating to the ordering of additional parenting time when court-ordered parenting time has been denied",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB265&year=2027&code=R"
+    },
+    {
+     "id": "HB 375",
+     "title": "Modifies provisions regarding the State Legal Expense Fund",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB375&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2164,7 +2212,28 @@
    "email": "Jaclyn.Zimmermann@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2510",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 376",
+     "title": "Exempts the retail sale of food from state sales and use tax",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB376&year=2027&code=R"
+    },
+    {
+     "id": "HB 377",
+     "title": "Modifies provisions relating to examinations and medical care for victims of sexual assault",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB377&year=2027&code=R"
+    },
+    {
+     "id": "HB 378",
+     "title": "Creates provisions relating to insurance coverage for damage to siding on real property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB378&year=2027&code=R"
+    },
+    {
+     "id": "HB 379",
+     "title": "Establishes the \"Missouri Free School Meals Program\" to reimburse schools for providing free breakfasts and lunches to all students",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB379&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=098"
   },
@@ -2891,7 +2960,7 @@
   "136": {
    "official_name": "Stephanie Hein",
    "district": "136",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-F, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-A, Jefferson City MO 65101",
    "phone": "573-751-0232",
    "email": "Stephanie.Hein@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2363",
@@ -3652,7 +3721,7 @@
     },
     {
      "id": "HJR 6",
-     "title": "Proposes a constitutiional amenment providing that retrospective laws may be enacted for civil childhood sexual abuse claims",
+     "title": "Proposes a constitutional amendment providing that retrospective laws may be enacted for civil childhood sexual abuse claims",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR6&year=2027&code=R"
     }
    ],
@@ -3822,6 +3891,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-02T12:20:02+00:00",
- "updated_display": "Dec 2, 2026"
+ "updated": "2026-12-03T12:31:11+00:00",
+ "updated_display": "Dec 3, 2026"
 }
