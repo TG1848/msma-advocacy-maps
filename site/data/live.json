@@ -574,7 +574,7 @@
   "26": {
    "official_name": "Tiffany Price",
    "district": "026",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-J, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-E, Jefferson City MO 65101",
    "phone": "573-751-2124",
    "email": "Tiffany.Price@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2484",
@@ -838,7 +838,28 @@
    "email": "Martin.Jacobs@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2489",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 392",
+     "title": "Modifies the \"Show MO Act\" film tax credit for qualified motion media production projects",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB392&year=2027&code=R"
+    },
+    {
+     "id": "HB 393",
+     "title": "Modifies provisions governing school administrator evaluations and contracts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB393&year=2027&code=R"
+    },
+    {
+     "id": "HB 394",
+     "title": "Creates provisions relating to the participation of complainant patients or their representatives in the discipline proceedings for certain health care professionals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB394&year=2027&code=R"
+    },
+    {
+     "id": "HB 395",
+     "title": "Allows for primary enforcement of the seat belt law",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB395&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=038"
   },
@@ -1437,14 +1458,45 @@
    "email": "Wendy.Hausman@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2360",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 398",
+     "title": "Modifies and establishes provisions relating to the protection of children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB398&year=2027&code=R"
+    },
+    {
+     "id": "HB 399",
+     "title": "Establishes the Missouri Consumer Fair Pricing Protection Act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB399&year=2027&code=R"
+    },
+    {
+     "id": "HB 400",
+     "title": "Creates provisions relating to health care provider participation in health insurance plans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB400&year=2027&code=R"
+    },
+    {
+     "id": "HB 401",
+     "title": "Prohibits state agencies from using the term \"West Bank\" in official government materials and instead requires the area to be referred to as Judea and Samaria",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB401&year=2027&code=R"
+    },
+    {
+     "id": "HB 402",
+     "title": "Modifies provisions relating to county developmental disability resource board taxes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB402&year=2027&code=R"
+    },
+    {
+     "id": "HB 403",
+     "title": "Modifies and creates provisions relating to protection of certain individuals affected by digital media",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB403&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=065"
   },
   "66": {
    "official_name": "Marlene Terry",
    "district": "066",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-E, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 135, Jefferson City MO 65101",
    "phone": "573-751-6845",
    "email": "Marlene.Terry@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2247",
@@ -1506,6 +1558,11 @@
      "id": "HB 367",
      "title": "Creates provisions relating to limitations on the use of artificial intelligence in health insurance utilization reviews",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB367&year=2027&code=R"
+    },
+    {
+     "id": "HB 391",
+     "title": "Establishes provisions relating to child safety on motorcycles and motortricycles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB391&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1960,6 +2017,11 @@
      "id": "HB 348",
      "title": "Creates provisions relating to staffing for emergency departments in hospitals",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB348&year=2027&code=R"
+    },
+    {
+     "id": "HB 396",
+     "title": "Requires insurance coverage of skin cancer screenings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB396&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2488,7 +2550,7 @@
   "109": {
    "official_name": "John Simmons",
    "district": "109",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 408-B, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 413-A, Jefferson City MO 65101",
    "phone": "573-751-3776",
    "email": "John.Simmons@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2097",
@@ -2733,6 +2795,11 @@
      "id": "HB 114",
      "title": "Establishes the \"Hope for Missouri Patients Act\"",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB114&year=2027&code=R"
+    },
+    {
+     "id": "HB 390",
+     "title": "Establishes the \"Interstate Massage Compact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB390&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3313,6 +3380,11 @@
      "id": "HB 252",
      "title": "Modifies provisions relating to venue for certain actions",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB252&year=2027&code=R"
+    },
+    {
+     "id": "HB 397",
+     "title": "Modifies provisions relating to controlled substances, including kratom and opioids",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB397&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3876,6 +3948,16 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB174&year=2027&code=R"
     },
     {
+     "id": "HB 388",
+     "title": "Modifies participation in extracurricular activities by nonpublic school students",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB388&year=2027&code=R"
+    },
+    {
+     "id": "HB 389",
+     "title": "Modifies provisions for administrative rules",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB389&year=2027&code=R"
+    },
+    {
      "id": "HJR 8",
      "title": "Proposes a constitutional amendment relating to modification of the constitution",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR8&year=2027&code=R"
@@ -3891,6 +3973,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-03T12:31:11+00:00",
- "updated_display": "Dec 3, 2026"
+ "updated": "2026-12-04T11:11:34+00:00",
+ "updated_display": "Dec 4, 2026"
 }
