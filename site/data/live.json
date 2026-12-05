@@ -103,7 +103,18 @@
    "email": "Kelly.Gatts@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 414",
+     "title": "Creates the offense of operation of a video lottery game terminal",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB414&year=2027&code=R"
+    },
+    {
+     "id": "HB 415",
+     "title": "Establishes a work program within the department of corrections to build single-family homes and other residential structures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB415&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=006"
   },
@@ -1703,7 +1714,18 @@
    "email": "Kennedy.Moore@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 411",
+     "title": "Modifies laws regarding public nuisances",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB411&year=2027&code=R"
+    },
+    {
+     "id": "HB 412",
+     "title": "Allows the reporting of a privileged communication regarding child abuse and neglect that is made to a minister or clergyperson",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB412&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=073"
   },
@@ -2365,6 +2387,11 @@
      "id": "HB 259",
      "title": "Changes amount of the fee a political subdivision may impose for water service line repair or replacement",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB259&year=2027&code=R"
+    },
+    {
+     "id": "HB 409",
+     "title": "Establishes parameters on when a political subdivision may impose fines or penalties based on number or frequency of a business or commercial entity's requests for emergency services",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB409&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2737,6 +2764,21 @@
      "id": "HB 275",
      "title": "Modifies and creates new provisions relating to utilities",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB275&year=2027&code=R"
+    },
+    {
+     "id": "HB 404",
+     "title": "Modifies provisions relating to county officials",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB404&year=2027&code=R"
+    },
+    {
+     "id": "HB 405",
+     "title": "Delays the increase in the minimum teacher salary for five years",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB405&year=2027&code=R"
+    },
+    {
+     "id": "HB 406",
+     "title": "eliminate the increase to the minimum teacher salary",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB406&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2947,6 +2989,21 @@
      "id": "HB 345",
      "title": "Modifies provisions relating to unlawful use of weapons",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB345&year=2027&code=R"
+    },
+    {
+     "id": "HB 407",
+     "title": "Establishes the \"Private Citizen Nuisance Protection Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB407&year=2027&code=R"
+    },
+    {
+     "id": "HB 408",
+     "title": "Establishes membership requirements for certain licensees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB408&year=2027&code=R"
+    },
+    {
+     "id": "HB 410",
+     "title": "Modifies provisions relating to firearm silencers and short-barreled rifles or shotguns",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB410&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3894,7 +3951,13 @@
    "email": "Roger.Koch@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 413",
+     "title": "Establishes the \"Missouri Disabled Veterans Homestead Tax Credit Act\", authorizing counties to adopt a real property tax credit for certain disabled veterans who own a homestead",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB413&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=162"
   },
@@ -3973,6 +4036,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-04T11:11:34+00:00",
- "updated_display": "Dec 4, 2026"
+ "updated": "2026-12-05T11:05:40+00:00",
+ "updated_display": "Dec 5, 2026"
 }
