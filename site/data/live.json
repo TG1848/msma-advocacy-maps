@@ -67,7 +67,13 @@
    "email": "Phillip.Fox@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 423",
+     "title": "Removes the expiration date on the Uniform Small Wireless Facility Deployment Act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB423&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=002"
   },
@@ -484,6 +490,21 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB256&year=2027&code=R"
     },
     {
+     "id": "HB 450",
+     "title": "Creates provisions relating to compensation for assisting with veterans' benefits matters",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB450&year=2027&code=R"
+    },
+    {
+     "id": "HB 451",
+     "title": "Modifies provisions relating to leaves of absence for military service",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB451&year=2027&code=R"
+    },
+    {
+     "id": "HB 452",
+     "title": "Exempts the retail sale of food from state sales and use tax",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB452&year=2027&code=R"
+    },
+    {
      "id": "HJR 20",
      "title": "Proposes a constitutional amendment relating to real property tax assessments",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR20&year=2027&code=R"
@@ -820,7 +841,7 @@
   "36": {
    "official_name": "Anthony Ealy",
    "district": "036",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 130-DC, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 107 (Vestibule), Jefferson City MO 65101",
    "phone": "573-751-9469",
    "email": "Anthony.Ealy@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2384",
@@ -901,7 +922,7 @@
   "41": {
    "official_name": "Doyle Justus",
    "district": "041",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 114-C, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 408-A, Jefferson City MO 65101",
    "phone": "573-751-9459",
    "email": "Doyle.Justus@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2364",
@@ -918,7 +939,23 @@
    "email": "Jeff.Myers@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2392",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 432",
+     "title": "Establishes the \"Missouri Defense and Energy Independence Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB432&year=2027&code=R"
+    },
+    {
+     "id": "HB 433",
+     "title": "Imposes  limitations on the use of automatic license plate reader systems by law enforcement and establishes certain offenses relating to the misuse of such systems and of data generated from such systems",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB433&year=2027&code=R"
+    },
+    {
+     "id": "HB 434",
+     "title": "Modifies the offense of resisting or interfering with arrest, detention, or stop",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB434&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=042"
   },
@@ -1050,6 +1087,16 @@
      "id": "HB 214",
      "title": "Modifies provisions relating to smoking regulations",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB214&year=2027&code=R"
+    },
+    {
+     "id": "HB 424",
+     "title": "Creates new fire safety requirements for doors in public schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB424&year=2027&code=R"
+    },
+    {
+     "id": "HB 425",
+     "title": "Modifies provisions regarding assisted reproduction under the uniform parentage act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB425&year=2027&code=R"
     }
    ],
    "cosponsored": 1,
@@ -1063,7 +1110,23 @@
    "email": "Tim.Taylor@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2217",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 426",
+     "title": "Changes the law regarding firearm concealed carry permits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB426&year=2027&code=R"
+    },
+    {
+     "id": "HB 427",
+     "title": "Repeals the \"Missouri Economic Diversification and Afforestation Act of 1990\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB427&year=2027&code=R"
+    },
+    {
+     "id": "HJR 24",
+     "title": "Proposes a constitutional amendment modifying provisions relating to property tax",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR24&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=048"
   },
@@ -1265,12 +1328,12 @@
    "bills": [
     {
      "id": "HB 71",
-     "title": "Modifies the total cost of living adjustments for members of the Public School Retirement System and the Public Education Employee Retirement System",
+     "title": "Modifies the total cost-of-living adjustments for members of the Public School Retirement System and the Public Education Employee Retirement System",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB71&year=2027&code=R"
     },
     {
      "id": "HB 72",
-     "title": "Exempts purchasers of certain dyed diesel fuel from the requirement to file a Form 149 Sales/Use Tax Exemption Certificate",
+     "title": "Modifies provisions relating to the sale of dyed diesel fuel",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB72&year=2027&code=R"
     },
     {
@@ -1347,7 +1410,7 @@
     },
     {
      "id": "HB 80",
-     "title": "Authorizes a transient guest tax for any revenue purpose in the city of Gasconade",
+     "title": "Authorizes a transient guest tax for tourism purposes in the city of Gasconade",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB80&year=2027&code=R"
     },
     {
@@ -1369,6 +1432,26 @@
      "id": "HB 84",
      "title": "Modifies provisions relating to the memorial highway designation process",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB84&year=2027&code=R"
+    },
+    {
+     "id": "HB 446",
+     "title": "Modifies provisions relating to taxes in library districts in certain counties",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB446&year=2027&code=R"
+    },
+    {
+     "id": "HB 447",
+     "title": "Adds provisions relating to just compensation for condemned agricultural and horticultural property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB447&year=2027&code=R"
+    },
+    {
+     "id": "HB 448",
+     "title": "Modifies provisions relating to indoor air quality",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB448&year=2027&code=R"
+    },
+    {
+     "id": "HB 449",
+     "title": "Requires all children less than two years of age to be placed in rear-facing child passenger restraint systems",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB449&year=2027&code=R"
     },
     {
      "id": "HJR 5",
@@ -1755,7 +1838,7 @@
   "75": {
    "official_name": "Chanel Mosley",
    "district": "075",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-I, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-D, Jefferson City MO 65101",
    "phone": "573-751-5538",
    "email": "Chanel.Mosley@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2502",
@@ -2365,7 +2448,48 @@
    "email": "Richard.West@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2245",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 437",
+     "title": "Establishes general requirements for meetings of governing bodies of political subdivisions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB437&year=2027&code=R"
+    },
+    {
+     "id": "HB 438",
+     "title": "Reduces the assessment percentage of tangible personal property over a period of years",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB438&year=2027&code=R"
+    },
+    {
+     "id": "HB 439",
+     "title": "Modifies provisions relating to alternative therapies and treatments, including psilocybin",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB439&year=2027&code=R"
+    },
+    {
+     "id": "HB 440",
+     "title": "Creates provisions relating to reporting requirements of prosecuting attorneys",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB440&year=2027&code=R"
+    },
+    {
+     "id": "HB 441",
+     "title": "Requires law enforcement officers to receive training on officer-canine encounters and canine behaviors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB441&year=2027&code=R"
+    },
+    {
+     "id": "HB 442",
+     "title": "requires homeowners' associations to dissolve every ten years after establishment unless the association receives a majority vote for renewal",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB442&year=2027&code=R"
+    },
+    {
+     "id": "HB 443",
+     "title": "Reduces the assessment percentage of tangible personal property over a period of years",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB443&year=2027&code=R"
+    },
+    {
+     "id": "HB 444",
+     "title": "Authorizes pay increases for certain employees of the general assembly with college degrees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB444&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=102"
   },
@@ -2561,6 +2685,11 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB160&year=2027&code=R"
     },
     {
+     "id": "HB 445",
+     "title": "Modifies provisions governing city-county library boards of trustees in St. Charles County",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB445&year=2027&code=R"
+    },
+    {
      "id": "HJR 10",
      "title": "Proposes a constitutional amendment granting homestead and personal property tax exemptions to certain veterans proportional to the veteran's disability rating",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR10&year=2027&code=R"
@@ -2582,7 +2711,18 @@
    "email": "John.Simmons@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2097",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 435",
+     "title": "Modifies provisions for fire protection districts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB435&year=2027&code=R"
+    },
+    {
+     "id": "HB 436",
+     "title": "Changes the law regarding primary elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB436&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=109"
   },
@@ -2594,7 +2734,23 @@
    "email": "Niles.Stephens@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 416",
+     "title": "Establishes provisions relating to the effect of homicide on benefits received from a decedent's estate",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB416&year=2027&code=R"
+    },
+    {
+     "id": "HB 417",
+     "title": "Requires certain special school districts to make disclosures regarding revenue and staffing in their annual budget",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB417&year=2027&code=R"
+    },
+    {
+     "id": "HB 418",
+     "title": "Modifies provisions governing the school calendar",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB418&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=110"
   },
@@ -2736,6 +2892,26 @@
      "id": "HB 301",
      "title": "Modifies provisions governing the seizure of property for tax delinquencies",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB301&year=2027&code=R"
+    },
+    {
+     "id": "HB 419",
+     "title": "Modifies provisions relating to elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB419&year=2027&code=R"
+    },
+    {
+     "id": "HB 420",
+     "title": "Modifies provisions relating to personal property assessments",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB420&year=2027&code=R"
+    },
+    {
+     "id": "HB 421",
+     "title": "Modifies provisions relating to personal property assessments",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB421&year=2027&code=R"
+    },
+    {
+     "id": "HB 422",
+     "title": "Implements a two-year motor fuel tax reduction",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB422&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2915,7 +3091,7 @@
   "125": {
    "official_name": "Dane Diehl",
    "district": "125",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 114-B, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 408-B, Jefferson City MO 65101",
    "phone": "573-751-4065",
    "email": "Dane.Diehl@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2370",
@@ -3233,6 +3409,26 @@
      "id": "HB 272",
      "title": "Requires utility companies with more than twenty-five percent foreign ownership to divest by December 31, 2041",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB272&year=2027&code=R"
+    },
+    {
+     "id": "HB 428",
+     "title": "Establishes provisions relating to the 5th grade Hunter Safety Course",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB428&year=2027&code=R"
+    },
+    {
+     "id": "HB 429",
+     "title": "Modifies provisions relating to sex designations on birth certificates",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB429&year=2027&code=R"
+    },
+    {
+     "id": "HB 430",
+     "title": "Creates criminal penalties for Article V Convention commissioners",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB430&year=2027&code=R"
+    },
+    {
+     "id": "HB 431",
+     "title": "Modifies provisions governing candidate filing location for nonpartisan elections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB431&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4036,6 +4232,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-05T11:05:40+00:00",
- "updated_display": "Dec 5, 2026"
+ "updated": "2026-12-08T11:11:05+00:00",
+ "updated_display": "Dec 8, 2026"
 }
