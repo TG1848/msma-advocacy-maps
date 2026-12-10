@@ -903,7 +903,13 @@
    "email": "Mark.Meirath@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2490",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 454",
+     "title": "Allows county commissions to opt out of collecting late fees and penalties on delinquent property taxes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB454&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=039"
   },
@@ -1037,6 +1043,11 @@
      "id": "HB 243",
      "title": "Adds additional options for photo identification needed to vote",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB243&year=2027&code=R"
+    },
+    {
+     "id": "HB 455",
+     "title": "Establishes the \"Missouri Teachers Matter Grant Program\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB455&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1325,7 +1336,7 @@
   "58": {
    "official_name": "Willard Haley",
    "district": "058",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 234, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 402, Jefferson City MO 65101",
    "phone": "573-751-2077",
    "email": "Willard.Haley@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2221",
@@ -1761,7 +1772,7 @@
   "70": {
    "official_name": "Stephanie Boykin",
    "district": "070",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-J, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-K, Jefferson City MO 65101",
    "phone": "573-751-4163",
    "email": "Stephanie.Boykin@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2500",
@@ -1879,7 +1890,7 @@
   "78": {
    "official_name": "Marty Joe Murray",
    "district": "078",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 135-AB, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 130-DC, Jefferson City MO 65101",
    "phone": "573-751-2383",
    "email": "Marty.Murray@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2503",
@@ -2695,6 +2706,11 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB445&year=2027&code=R"
     },
     {
+     "id": "HB 461",
+     "title": "Establishes the \"Motivational Boot Camp Incarceration Program\" in the department of corrections and allows certain persons to be sentenced to the Program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB461&year=2027&code=R"
+    },
+    {
      "id": "HJR 10",
      "title": "Proposes a constitutional amendment granting homestead and personal property tax exemptions to certain veterans proportional to the veteran's disability rating",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR10&year=2027&code=R"
@@ -2767,7 +2783,18 @@
    "email": "Cecelie.Williams@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2515",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 456",
+     "title": "Establishes the Missouri building codes act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB456&year=2027&code=R"
+    },
+    {
+     "id": "HB 457",
+     "title": "Modifies the definition of excavation in the \"Underground Facility Safety and Damage Prevention Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB457&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=111"
   },
@@ -3447,7 +3474,13 @@
    "email": "Melissa.Schmidt@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2523",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 460",
+     "title": "Modifies provisions relating to the confidentiality of certain case records",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB460&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=141"
   },
@@ -3459,7 +3492,18 @@
    "email": "Jeff.Brown@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 458",
+     "title": "Creates provisions relating to firearm hold agreements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB458&year=2027&code=R"
+    },
+    {
+     "id": "HB 459",
+     "title": "Creates provisions relating to artificial intelligence in mental health",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB459&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=142"
   },
@@ -4237,6 +4281,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-09T11:51:38+00:00",
- "updated_display": "Dec 9, 2026"
+ "updated": "2026-12-10T11:55:27+00:00",
+ "updated_display": "Dec 10, 2026"
 }
