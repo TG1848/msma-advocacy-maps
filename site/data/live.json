@@ -1000,6 +1000,11 @@
      "id": "HB 264",
      "title": "Modifies provisions governing mailed notice to sewer district customers with unpaid charges",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB264&year=2027&code=R"
+    },
+    {
+     "id": "HB 482",
+     "title": "Modifies guidelines for student participation in athletic contests organized by sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB482&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1061,7 +1066,28 @@
    "email": "David.Smith@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2290",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 463",
+     "title": "Modifies provisions relating to catalytic converters",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB463&year=2027&code=R"
+    },
+    {
+     "id": "HB 464",
+     "title": "Establishes provisions relating to the refiling of dismissed cases",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB464&year=2027&code=R"
+    },
+    {
+     "id": "HB 465",
+     "title": "Sets a cap on rental application fees charged by a landlord from a prospective tenant",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB465&year=2027&code=R"
+    },
+    {
+     "id": "HB 466",
+     "title": "Exempts the retail sale of food from state sales and use tax",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB466&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=046"
   },
@@ -1166,6 +1192,46 @@
      "id": "HB 382",
      "title": "Creates provisions relating to insurance coverage of preventative health care services",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB382&year=2027&code=R"
+    },
+    {
+     "id": "HB 472",
+     "title": "Creates provisions relating to the disclosure of patients' citizenship or immigration status",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB472&year=2027&code=R"
+    },
+    {
+     "id": "HB 473",
+     "title": "Creates provisions relating to immunity from liability for health care professionals who inquire about potential dangers in patients' homes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB473&year=2027&code=R"
+    },
+    {
+     "id": "HB 474",
+     "title": "Establishes an modifies provisions relating to landlords and tenants",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB474&year=2027&code=R"
+    },
+    {
+     "id": "HB 475",
+     "title": "Prohibits health carriers from requiring prior authorization of inpatient psychiatric hospital services",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB475&year=2027&code=R"
+    },
+    {
+     "id": "HB 476",
+     "title": "Modifies provisions relating to payments for prescription drugs",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB476&year=2027&code=R"
+    },
+    {
+     "id": "HB 477",
+     "title": "Creates the senior tenant bill of rights",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB477&year=2027&code=R"
+    },
+    {
+     "id": "HB 478",
+     "title": "Creates provisions related to insurance coverage of annual kidney function screenings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB478&year=2027&code=R"
+    },
+    {
+     "id": "HB 479",
+     "title": "Establishes the \"Respiratory Care Interstate Compact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB479&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1246,6 +1312,11 @@
      "id": "HB 453",
      "title": "Modifies provisions relating to the use of force by a law enforcement officer",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB453&year=2027&code=R"
+    },
+    {
+     "id": "HB 462",
+     "title": "Modifies provisions relating to a graduate medical education grant program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB462&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1468,6 +1539,11 @@
      "id": "HB 449",
      "title": "Requires all children less than two years of age to be placed in rear-facing child passenger restraint systems",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB449&year=2027&code=R"
+    },
+    {
+     "id": "HB 470",
+     "title": "Modifies provisions relating to the Missouri Gaming Commission",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB470&year=2027&code=R"
     },
     {
      "id": "HJR 5",
@@ -1846,6 +1922,11 @@
      "id": "HB 347",
      "title": "Makes election day a state holiday",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB347&year=2027&code=R"
+    },
+    {
+     "id": "HB 471",
+     "title": "Requires school districts and charter schools to provide instruction in cursive writing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB471&year=2027&code=R"
     }
    ],
    "cosponsored": 11,
@@ -3629,6 +3710,16 @@
      "id": "HB 319",
      "title": "Modifies provisions relating to nursing education programs",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB319&year=2027&code=R"
+    },
+    {
+     "id": "HB 480",
+     "title": "Modifies provisions governing the termination of certain state college and university employees",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB480&year=2027&code=R"
+    },
+    {
+     "id": "HB 481",
+     "title": "Modifies provisions within the Missouri Securities Act of 2003",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB481&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3812,7 +3903,23 @@
    "email": "Lisa.Durnell@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2529",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 467",
+     "title": "Designates the city of Willow Springs as the \"Bear City of Missouri\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB467&year=2027&code=R"
+    },
+    {
+     "id": "HB 468",
+     "title": "Provides for vehicles operated by canine search and rescue teams to be treated as emergency vehicles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB468&year=2027&code=R"
+    },
+    {
+     "id": "HB 469",
+     "title": "Modifies provisions relating to firearms",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB469&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=154"
   },
@@ -3961,7 +4068,7 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR4&year=2027&code=R"
     }
    ],
-   "cosponsored": 0,
+   "cosponsored": 2,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=155"
   },
   "156": {
@@ -4281,6 +4388,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-10T11:55:27+00:00",
- "updated_display": "Dec 10, 2026"
+ "updated": "2026-12-11T11:44:52+00:00",
+ "updated_display": "Dec 11, 2026"
 }
