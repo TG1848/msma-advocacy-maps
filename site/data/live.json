@@ -119,6 +119,11 @@
      "id": "HB 415",
      "title": "Establishes a work program within the department of corrections to build single-family homes and other residential structures",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB415&year=2027&code=R"
+    },
+    {
+     "id": "HB 492",
+     "title": "Prohibits the sale of cell-cultured protein for human consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB492&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -219,7 +224,13 @@
    "email": "Paul.Gatewood@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 490",
+     "title": "Establishes a process for de novo review of a peace officer's placement on a potential impeachment disclosure list",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB490&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=010"
   },
@@ -231,7 +242,13 @@
    "email": "Taylor.Crouse@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 491",
+     "title": "Modifies provisions for eminent domain for utility purposes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB491&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=011"
   },
@@ -571,7 +588,33 @@
    "email": "Kevin.Garner@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 495",
+     "title": "Extends the duration of unemployment benefits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB495&year=2027&code=R"
+    },
+    {
+     "id": "HB 496",
+     "title": "Requires a firearm owner to report lost or stolen firearms",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB496&year=2027&code=R"
+    },
+    {
+     "id": "HB 497",
+     "title": "Creates provisions requiring realtors and landlords to provide new residents with voter registration packets",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB497&year=2027&code=R"
+    },
+    {
+     "id": "HB 498",
+     "title": "Prohibits discrimination based on sexual orientation, gender identity, or veteran status",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB498&year=2027&code=R"
+    },
+    {
+     "id": "HB 499",
+     "title": "Creates provisions relating to a restricted firearms list",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB499&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=024"
   },
@@ -1447,6 +1490,31 @@
      "id": "HB 77",
      "title": "Allows electrical corporations to charge for services based on the costs of certain construction work in progress",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB77&year=2027&code=R"
+    },
+    {
+     "id": "HB 484",
+     "title": "Establishes provisions relating to the granting of certain teaching certificates",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB484&year=2027&code=R"
+    },
+    {
+     "id": "HB 485",
+     "title": "Modifies provisions governing the Career and Technical Education Advisory Council",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB485&year=2027&code=R"
+    },
+    {
+     "id": "HB 486",
+     "title": "Removes the department of higher education and workforce development from student loan oversight",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB486&year=2027&code=R"
+    },
+    {
+     "id": "HB 487",
+     "title": "Modifies provisions governing the \"Fast Track Workforce Incentive Grant\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB487&year=2027&code=R"
+    },
+    {
+     "id": "HB 488",
+     "title": "Modifies provisions related to public safety sales tax in the city of Laurie",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB488&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2016,6 +2084,16 @@
      "id": "HB 369",
      "title": "Creates and modifies provisions relating to the protection of certain individuals affected by digital media",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB369&year=2027&code=R"
+    },
+    {
+     "id": "HB 493",
+     "title": "Precludes an institutional investor or its subsidiaries or affiliates to purchase residential property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB493&year=2027&code=R"
+    },
+    {
+     "id": "HB 494",
+     "title": "Establishes provisions relating to visitors to jails or detention facilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB494&year=2027&code=R"
     },
     {
      "id": "HJR 7",
@@ -2851,6 +2929,11 @@
      "id": "HB 418",
      "title": "Modifies provisions governing the school calendar",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB418&year=2027&code=R"
+    },
+    {
+     "id": "HB 489",
+     "title": "Requires the department of natural resources to submit a revised state implementation plan to the United States Environmental Protection Agency that eliminates all state motor vehicle emissions inspection requirements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB489&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2874,6 +2957,11 @@
      "id": "HB 457",
      "title": "Modifies the definition of excavation in the \"Underground Facility Safety and Damage Prevention Act\"",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB457&year=2027&code=R"
+    },
+    {
+     "id": "HB 483",
+     "title": "Establishes the \"Missouri Statewide Sexual Assault Response Task Force\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB483&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4388,6 +4476,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-11T11:44:52+00:00",
- "updated_display": "Dec 11, 2026"
+ "updated": "2026-12-12T11:18:53+00:00",
+ "updated_display": "Dec 12, 2026"
 }
