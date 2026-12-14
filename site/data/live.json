@@ -213,7 +213,7 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB327&year=2027&code=R"
     }
    ],
-   "cosponsored": 0,
+   "cosponsored": 7,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=009"
   },
   "10": {
@@ -4476,6 +4476,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-12T11:18:53+00:00",
- "updated_display": "Dec 12, 2026"
+ "updated": "2026-12-14T12:02:22+00:00",
+ "updated_display": "Dec 14, 2026"
 }
