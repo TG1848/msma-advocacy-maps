@@ -62,7 +62,7 @@
   "2": {
    "official_name": "Phillip Fox",
    "district": "002",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 235-BA, Jefferson City MO 65101",
    "phone": "573-751-4285",
    "email": "Phillip.Fox@house.mo.gov",
    "photo": "",
@@ -72,6 +72,11 @@
      "id": "HB 423",
      "title": "Removes the expiration date on the Uniform Small Wireless Facility Deployment Act",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB423&year=2027&code=R"
+    },
+    {
+     "id": "HJR 25",
+     "title": "Proposes a constitutional amendment that increases the debt limit for school districts",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR25&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -80,7 +85,7 @@
   "4": {
    "official_name": "Keith Gudehus",
    "district": "004",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 236-B, Jefferson City MO 65101",
    "phone": "573-751-3644",
    "email": "Keith.Gudehus@house.mo.gov",
    "photo": "",
@@ -92,7 +97,7 @@
   "5": {
    "official_name": "Roth McElvain",
    "district": "005",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-CA, Jefferson City MO 65101",
    "phone": "573-751-3613",
    "email": "Roth.McElvain@house.mo.gov",
    "photo": "",
@@ -104,7 +109,7 @@
   "6": {
    "official_name": "Kelly Gatts",
    "district": "006",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 409-B, Jefferson City MO 65101",
    "phone": "573-751-6566",
    "email": "Kelly.Gatts@house.mo.gov",
    "photo": "",
@@ -132,7 +137,7 @@
   "7": {
    "official_name": "Jeremy Clevenger",
    "district": "007",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 406-A, Jefferson City MO 65101",
    "phone": "573-751-2917",
    "email": "Jeremy.Clevenger@house.mo.gov",
    "photo": "",
@@ -149,7 +154,33 @@
    "email": "Josh.Hurlbert@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2242",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 564",
+     "title": "Modifies provisions relating to the creation of local port authorities in cities and counties",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB564&year=2027&code=R"
+    },
+    {
+     "id": "HB 565",
+     "title": "Establishes provisions relating to college and career readiness assessments",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB565&year=2027&code=R"
+    },
+    {
+     "id": "HB 566",
+     "title": "Enacts provisions requiring school districts to develop policies for released-time courses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB566&year=2027&code=R"
+    },
+    {
+     "id": "HB 567",
+     "title": "Modifies certain provisions relating to renewable energy",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB567&year=2027&code=R"
+    },
+    {
+     "id": "HB 568",
+     "title": "Creates provisions relating to licensure of naturopathic doctors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB568&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=008"
   },
@@ -211,6 +242,21 @@
      "id": "HB 327",
      "title": "Establishes provisions relating to access violations at a place of business",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB327&year=2027&code=R"
+    },
+    {
+     "id": "HB 513",
+     "title": "Establishes a motor vehicle titling and registration option for utility vehicles and recreational off-highway vehicles",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB513&year=2027&code=R"
+    },
+    {
+     "id": "HB 514",
+     "title": "Modifies provisions relating to offenses involving animals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB514&year=2027&code=R"
+    },
+    {
+     "id": "HB 515",
+     "title": "Modifies provisions governing the assessment and taxation of property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB515&year=2027&code=R"
     }
    ],
    "cosponsored": 7,
@@ -219,7 +265,7 @@
   "10": {
    "official_name": "Paul Gatewood",
    "district": "010",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 233-B, Jefferson City MO 65101",
    "phone": "573-751-9755",
    "email": "Paul.Gatewood@house.mo.gov",
    "photo": "",
@@ -237,7 +283,7 @@
   "11": {
    "official_name": "Taylor Crouse",
    "district": "011",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 406-B, Jefferson City MO 65101",
    "phone": "573-751-3643",
    "email": "Taylor.Crouse@house.mo.gov",
    "photo": "",
@@ -255,7 +301,7 @@
   "12": {
    "official_name": "Tracey Steele",
    "district": "012",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-I, Jefferson City MO 65101",
    "phone": "573-751-9760",
    "email": "Tracey.Steele@house.mo.gov",
    "photo": "",
@@ -267,7 +313,7 @@
   "13": {
    "official_name": "John Elliott",
    "district": "013",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-E, Jefferson City MO 65101",
    "phone": "573-751-6593",
    "email": "John.Elliot@house.mo.gov",
    "photo": "",
@@ -354,7 +400,7 @@
   "16": {
    "official_name": "Dan Kinate",
    "district": "016",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-G, Jefferson City MO 65101",
    "phone": "573-751-9458",
    "email": "Dan.Kinate@house.mo.gov",
    "photo": "",
@@ -366,7 +412,7 @@
   "17": {
    "official_name": "Susan Hoisington",
    "district": "017",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-H, Jefferson City MO 65101",
    "phone": "573-751-1218",
    "email": "Susan.Hoisington@house.mo.gov",
    "photo": "",
@@ -383,7 +429,58 @@
    "email": "Eric.Woods@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2367",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 524",
+     "title": "Modifies provisions to allow collector to waive fees and penalties if tax payer made a good faith effort to pay",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB524&year=2027&code=R"
+    },
+    {
+     "id": "HB 525",
+     "title": "Modifies the procedure for filling a vacancy in the general assembly",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB525&year=2027&code=R"
+    },
+    {
+     "id": "HB 526",
+     "title": "Creates provisions relating to regulation of online content involving minors",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB526&year=2027&code=R"
+    },
+    {
+     "id": "HB 527",
+     "title": "Creates provisions relating to the use of reproductive or sexual health application information",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB527&year=2027&code=R"
+    },
+    {
+     "id": "HB 528",
+     "title": "Modifies provisions for campaign solicitation disclosures",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB528&year=2027&code=R"
+    },
+    {
+     "id": "HB 529",
+     "title": "Requires electronic matter sent by campaign committees to include a \"paid for by\" statement",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB529&year=2027&code=R"
+    },
+    {
+     "id": "HB 530",
+     "title": "Requires arbitration agreements for certain disputes to be in a separate agreement",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB530&year=2027&code=R"
+    },
+    {
+     "id": "HB 531",
+     "title": "Creates provisions relating to automatic renewal or continuous service offers for consumers and cancellation mechanisms",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB531&year=2027&code=R"
+    },
+    {
+     "id": "HB 532",
+     "title": "Restricts areas relating to mining operations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB532&year=2027&code=R"
+    },
+    {
+     "id": "HJR 26",
+     "title": "Specifies that congressional redistricting shall occur only following a decennial census",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR26&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=018"
   },
@@ -468,7 +565,7 @@
   "20": {
    "official_name": "Jeff Spicer",
    "district": "020",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-I, Jefferson City MO 65101",
    "phone": "573-751-3674",
    "email": "Jeff.Spicer@house.mo.gov",
    "photo": "",
@@ -571,7 +668,7 @@
   "23": {
    "official_name": "Tony Van Trece",
    "district": "023",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-G, Jefferson City MO 65101",
    "phone": "573-751-0538",
    "email": "Tony.VanTrece@house.mo.gov",
    "photo": "",
@@ -583,7 +680,7 @@
   "24": {
    "official_name": "Kevin Garner",
    "district": "024",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-J, Jefferson City MO 65101",
    "phone": "573-751-4485",
    "email": "Kevin.Garner@house.mo.gov",
    "photo": "",
@@ -641,6 +738,16 @@
      "id": "HB 246",
      "title": "Creates provisions relating to artificial intelligence in mental health",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB246&year=2027&code=R"
+    },
+    {
+     "id": "HB 557",
+     "title": "Modifies provisions for public schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB557&year=2027&code=R"
+    },
+    {
+     "id": "HB 558",
+     "title": "Authorizes a tax credit for certain firearm safety training courses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB558&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -758,7 +865,7 @@
   "29": {
    "official_name": "Tedi Rowland",
    "district": "029",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-G, Jefferson City MO 65101",
    "phone": "573-751-3623",
    "email": "Tedi.Rowland@house.mo.gov",
    "photo": "",
@@ -770,7 +877,7 @@
   "30": {
    "official_name": "Kevin Grover",
    "district": "030",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-H, Jefferson City MO 65101",
    "phone": "573-751-0907",
    "email": "Kevin.Grover@house.mo.gov",
    "photo": "",
@@ -782,7 +889,7 @@
   "31": {
    "official_name": "Justin Geiser",
    "district": "031",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-J, Jefferson City MO 65101",
    "phone": "573-751-8636",
    "email": "Justin.Geiser@house.mo.gov",
    "photo": "",
@@ -794,7 +901,7 @@
   "32": {
    "official_name": "Mike Todd",
    "district": "032",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 234, Jefferson City MO 65101",
    "phone": "573-751-8636",
    "email": "Mike.Todd@house.mo.gov",
    "photo": "",
@@ -841,6 +948,16 @@
      "id": "HB 271",
      "title": "Modifies sunshine fee provisions for geographical information system data",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB271&year=2027&code=R"
+    },
+    {
+     "id": "HB 537",
+     "title": "Prohibits the act of registering a motor vehicle  in another state with the intent to circumvent the titling and registration requirements of this state",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB537&year=2027&code=R"
+    },
+    {
+     "id": "HB 538",
+     "title": "Establishes standards governing the use of Automated License Plate Recognition (ALPR) technology",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB538&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -872,7 +989,7 @@
   "35": {
    "official_name": "Michael Scott",
    "district": "035",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 116-3, Jefferson City MO 65101",
    "phone": "573-751-1459",
    "email": "Michael.Scott@house.mo.gov",
    "photo": "",
@@ -896,7 +1013,7 @@
   "37": {
    "official_name": "Karissa Varga",
    "district": "037",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 102-BA, Jefferson City MO 65101",
    "phone": "573-751-0238",
    "email": "Karissa.Varga@house.mo.gov",
    "photo": "",
@@ -964,7 +1081,18 @@
    "email": "Chad.Perkins@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2207",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 508",
+     "title": "Modifies provisions relating to capital gains taxes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB508&year=2027&code=R"
+    },
+    {
+     "id": "HB 509",
+     "title": "Modifies provisions relating to business income tax",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB509&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=040"
   },
@@ -1011,7 +1139,7 @@
   "43": {
    "official_name": "Brendan Webber",
    "district": "043",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 203-A, Jefferson City MO 65101",
    "phone": "573-751-3649",
    "email": "Brendan.Webber@house.mo.gov",
    "photo": "",
@@ -1283,7 +1411,7 @@
   "51": {
    "official_name": "Stephanie Gooden",
    "district": "051",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 203-B, Jefferson City MO 65101",
    "phone": "573-751-2204",
    "email": "Stephanie.Gooden@house.mo.gov",
    "photo": "",
@@ -1295,7 +1423,7 @@
   "52": {
    "official_name": "Israel Baeza",
    "district": "052",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 410-B, Jefferson City MO 65101",
    "phone": "573-751-9774",
    "email": "Israel.Baeza@house.mo.gov",
    "photo": "",
@@ -1426,7 +1554,7 @@
   "56": {
    "official_name": "Staci Czar",
    "district": "056",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 135-BC, Jefferson City MO 65101",
    "phone": "573-751-2175",
    "email": "Staci.Czar@house.mo.gov",
    "photo": "",
@@ -1438,7 +1566,7 @@
   "57": {
    "official_name": "Matt Sergent",
    "district": "057",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 404-B, Jefferson City MO 65101",
    "phone": "573-751-3971",
    "email": "Matt.Sergent@house.mo.gov",
    "photo": "",
@@ -1523,7 +1651,7 @@
   "59": {
    "official_name": "Carrie Tergin",
    "district": "059",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-B, Jefferson City MO 65101",
    "phone": "573-751-0665",
    "email": "Carrie.Tergin@house.mo.gov",
    "photo": "",
@@ -1535,7 +1663,7 @@
   "60": {
    "official_name": "Suzanne Luther",
    "district": "060",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 116-2, Jefferson City MO 65101",
    "phone": "573-751-2412",
    "email": "Suzanne.Luther@house.mo.gov",
    "photo": "",
@@ -1675,6 +1803,56 @@
      "id": "HB 209",
      "title": "Modifies provisions relating to electronic communications",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB209&year=2027&code=R"
+    },
+    {
+     "id": "HB 547",
+     "title": "Prohibits certain individuals from placing bets on election outcomes",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB547&year=2027&code=R"
+    },
+    {
+     "id": "HB 548",
+     "title": "Modifies provisions relating to state identification cards for at-risk youth",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB548&year=2027&code=R"
+    },
+    {
+     "id": "HB 549",
+     "title": "Adopts the \"Interstate Teacher Mobility Compact\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB549&year=2027&code=R"
+    },
+    {
+     "id": "HB 550",
+     "title": "Allows individuals filing declarations of candidacy or personal financial disclosure forms to request their addresses be redacted",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB550&year=2027&code=R"
+    },
+    {
+     "id": "HB 551",
+     "title": "Creates provisions relating to insurance coverage of biomarker testing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB551&year=2027&code=R"
+    },
+    {
+     "id": "HB 552",
+     "title": "Modifies a provision relating to a tax credit for new business facilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB552&year=2027&code=R"
+    },
+    {
+     "id": "HB 553",
+     "title": "Establishes the \"Sudden Cardiac Arrest Screening Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB553&year=2027&code=R"
+    },
+    {
+     "id": "HB 554",
+     "title": "Modifies motor vehicle inspection requirements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB554&year=2027&code=R"
+    },
+    {
+     "id": "HB 555",
+     "title": "Amends provisions relating to the state treasurer's ability to invest in linked deposits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB555&year=2027&code=R"
+    },
+    {
+     "id": "HB 556",
+     "title": "Establishes the \"Missouri Skilled Workers Opportunity Act\" for statewide mechanical and plumbing contracting work",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB556&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1683,7 +1861,7 @@
   "63": {
    "official_name": "Tony Lovasco",
    "district": "063",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CC, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 413-B, Jefferson City MO 65101",
    "phone": "573-751-1460",
    "email": "Tony.Lovasco@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2077",
@@ -1742,6 +1920,11 @@
      "id": "HB 403",
      "title": "Modifies and creates provisions relating to protection of certain individuals affected by digital media",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB403&year=2027&code=R"
+    },
+    {
+     "id": "HB 516",
+     "title": "Authorizes provisions relating to accessory dwelling units",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB516&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1928,7 +2111,7 @@
   "71": {
    "official_name": "Nicole Greer",
    "district": "071",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 116-A2, Jefferson City MO 65101",
    "phone": "573-751-4183",
    "email": "Nicole.Greer@house.mo.gov",
    "photo": "",
@@ -1940,7 +2123,7 @@
   "72": {
    "official_name": "Patrick Wroblewski",
    "district": "072",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 103-BA, Jefferson City MO 65101",
    "phone": "573-751-1832",
    "email": "Patrick.Wroblewski@house.mo.gov",
    "photo": "",
@@ -1952,7 +2135,7 @@
   "73": {
    "official_name": "Kennedy Moore",
    "district": "073",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 116-A1, Jefferson City MO 65101",
    "phone": "573-751-0855",
    "email": "Kennedy.Moore@house.mo.gov",
    "photo": "",
@@ -2107,7 +2290,7 @@
   "79": {
    "official_name": "Rachel D'Souza",
    "district": "079",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-F, Jefferson City MO 65101",
    "phone": "573-751-6800",
    "email": "Rachel.DSouza@house.mo.gov",
    "photo": "",
@@ -2501,7 +2684,7 @@
   "94": {
    "official_name": "Cathy \"Cat\" Summers",
    "district": "094",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 103-BB, Jefferson City MO 65101",
    "phone": "573-751-3719",
    "email": "Cat.Summers@house.mo.gov",
    "photo": "",
@@ -2513,7 +2696,7 @@
   "95": {
    "official_name": "Bob Mahacek",
    "district": "095",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CA, Jefferson City MO 65101",
    "phone": "573-751-3762",
    "email": "Bob.Mahacek@house.mo.gov",
    "photo": "",
@@ -2525,7 +2708,7 @@
   "96": {
    "official_name": "Matt Vitale",
    "district": "096",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-D, Jefferson City MO 65101",
    "phone": "573-751-2150",
    "email": "Matt.Vitale@house.mo.gov",
    "photo": "",
@@ -2537,12 +2720,18 @@
   "97": {
    "official_name": "David Robertson",
    "district": "097",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 110-A, Jefferson City MO 65101",
    "phone": "573-751-3751",
    "email": "David.Robertson@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 544",
+     "title": "Moves all local elections to the general election day",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB544&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=097"
   },
@@ -2582,7 +2771,7 @@
   "99": {
    "official_name": "Tori Schafer",
    "district": "099",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-H, Jefferson City MO 65101",
    "phone": "573-751-3859",
    "email": "Tori.Schafer@house.mo.gov",
    "photo": "",
@@ -2594,7 +2783,7 @@
   "100": {
    "official_name": "Mary Ann Perkins",
    "district": "100",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-I, Jefferson City MO 65101",
    "phone": "573-751-9765",
    "email": "MaryAnn.Perkins@house.mo.gov",
    "photo": "",
@@ -2606,7 +2795,7 @@
   "101": {
    "official_name": "Paul Lentz",
    "district": "101",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-J, Jefferson City MO 65101",
    "phone": "573-751-1247",
    "email": "Paul.Lentz@house.mo.gov",
    "photo": "",
@@ -2651,7 +2840,7 @@
     },
     {
      "id": "HB 442",
-     "title": "requires homeowners' associations to dissolve every ten years after establishment unless the association receives a majority vote for renewal",
+     "title": "Requires homeowners' associations to dissolve every ten years after establishment unless the association receives a majority vote for renewal",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB442&year=2027&code=R"
     },
     {
@@ -2663,6 +2852,26 @@
      "id": "HB 444",
      "title": "Authorizes pay increases for certain employees of the general assembly with college degrees",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB444&year=2027&code=R"
+    },
+    {
+     "id": "HB 517",
+     "title": "Repeals provisions relating to certain penalties for failure to deliver personal property lists",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB517&year=2027&code=R"
+    },
+    {
+     "id": "HB 518",
+     "title": "Modifies provisions for appointment of members to the bi-state development agency",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB518&year=2027&code=R"
+    },
+    {
+     "id": "HB 519",
+     "title": "Modifies provisions relating to judges in the twenty-second and eleventh judicial circuits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB519&year=2027&code=R"
+    },
+    {
+     "id": "HB 520",
+     "title": "Modifies provisions relating to alternative therapies for veterans and first responders",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB520&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2691,6 +2900,11 @@
      "id": "HB 409",
      "title": "Establishes parameters on when a political subdivision may impose fines or penalties based on number or frequency of a business or commercial entity's requests for emergency services",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB409&year=2027&code=R"
+    },
+    {
+     "id": "HB 512",
+     "title": "Amends provisions relating to guaranty associations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB512&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2699,7 +2913,7 @@
   "104": {
    "official_name": "Tara Murray",
    "district": "104",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-G, Jefferson City MO 65101",
    "phone": "573-751-2250",
    "email": "Tara.Murray@house.mo.gov",
    "photo": "",
@@ -2711,7 +2925,7 @@
   "105": {
    "official_name": "Cat Clayton",
    "district": "105",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-F, Jefferson City MO 65101",
    "phone": "573-751-2949",
    "email": "Cat.Clayton@house.mo.gov",
    "photo": "",
@@ -2723,7 +2937,7 @@
   "106": {
    "official_name": "Jewel Kelly",
    "district": "106",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 105-E, Jefferson City MO 65101",
    "phone": "573-751-1452",
    "email": "Jewel.Kelly@house.mo.gov",
    "photo": "",
@@ -2870,6 +3084,16 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB461&year=2027&code=R"
     },
     {
+     "id": "HB 521",
+     "title": "Establishes the \"Missouri Skilled Workers Opportunity Act\" for statewide mechanical and plumbing contracting work",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB521&year=2027&code=R"
+    },
+    {
+     "id": "HB 522",
+     "title": "Modifies provisions related to condemnation proceedings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB522&year=2027&code=R"
+    },
+    {
      "id": "HJR 10",
      "title": "Proposes a constitutional amendment granting homestead and personal property tax exemptions to certain veterans proportional to the veteran's disability rating",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR10&year=2027&code=R"
@@ -2901,6 +3125,21 @@
      "id": "HB 436",
      "title": "Changes the law regarding primary elections",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB436&year=2027&code=R"
+    },
+    {
+     "id": "HB 563",
+     "title": "Modifies provisions for ballot summary statements",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB563&year=2027&code=R"
+    },
+    {
+     "id": "HJR 28",
+     "title": "Proposes a constitutional amendment that modifies term limits for members of the general assembly",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR28&year=2027&code=R"
+    },
+    {
+     "id": "HJR 29",
+     "title": "Proposes a constitutional amendment relating to property tax exemptions for certain disabled veterans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR29&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2909,7 +3148,7 @@
   "110": {
    "official_name": "Niles Stephens",
    "district": "110",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 114-A, Jefferson City MO 65101",
    "phone": "573-751-0562",
    "email": "Niles.Stephens@house.mo.gov",
    "photo": "",
@@ -2970,7 +3209,7 @@
   "112": {
    "official_name": "Ed Callahan",
    "district": "112",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CB, Jefferson City MO 65101",
    "phone": "573-751-3607",
    "email": "Ed.Callahan@house.mo.gov",
    "photo": "",
@@ -2994,7 +3233,7 @@
   "114": {
    "official_name": "Ann Moloney",
    "district": "114",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 200-BC, Jefferson City MO 65101",
    "phone": "573-751-4451",
    "email": "Ann.Moloney@house.mo.gov",
    "photo": "",
@@ -3028,6 +3267,11 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB232&year=2027&code=R"
     },
     {
+     "id": "HB 523",
+     "title": "Establishes the \"Youthful Offender Sentencing Reform and Accountability Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB523&year=2027&code=R"
+    },
+    {
      "id": "HJR 12",
      "title": "Proposes a constitutional amendment relating to property tax exemptions for certain disabled veterans",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR12&year=2027&code=R"
@@ -3044,7 +3288,7 @@
   "116": {
    "official_name": "Jason Green",
    "district": "116",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 114-C, Jefferson City MO 65101",
    "phone": "573-751-3455",
    "email": "Jason.Green@house.mo.gov",
    "photo": "",
@@ -3056,7 +3300,7 @@
   "117": {
    "official_name": "Becky Laubinger",
    "district": "117",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-E, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 112, Jefferson City MO 65101",
    "phone": "573-751-2317",
    "email": "Becky.Laubinger@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2517",
@@ -3068,7 +3312,7 @@
   "118": {
    "official_name": "Amy DeClue",
    "district": "118",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 118-CC, Jefferson City MO 65101",
    "phone": "573-751-2398",
    "email": "Amy.DeClue@house.mo.gov",
    "photo": "",
@@ -3182,7 +3426,7 @@
   "121": {
    "official_name": "Keith Pritchard",
    "district": "121",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 411-A, Jefferson City MO 65101",
    "phone": "573-751-3834",
    "email": "Keith.Pritchard@house.mo.gov",
    "photo": "",
@@ -3272,6 +3516,16 @@
      "id": "HB 368",
      "title": "Prohibits the use of automated traffic enforcement systems and the use of automated license plate readers",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB368&year=2027&code=R"
+    },
+    {
+     "id": "HB 545",
+     "title": "Designates the Lake of the Ozarks as the official lake of the state of Missouri and as the boating capital of the state of Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB545&year=2027&code=R"
+    },
+    {
+     "id": "HB 546",
+     "title": "Modifies provisions relating to towing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB546&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3280,7 +3534,7 @@
   "124": {
    "official_name": "Kevin Onstott",
    "district": "124",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-G, Jefferson City MO 65101",
    "phone": "573-751-3604",
    "email": "Kevin.Onstott@house.mo.gov",
    "photo": "",
@@ -3314,6 +3568,21 @@
      "id": "HB 233",
      "title": "Modifies provisions relating to purchasers of grain",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB233&year=2027&code=R"
+    },
+    {
+     "id": "HB 534",
+     "title": "Modifies provisions authorizing an increase in tax for the senior citizens' services fund",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB534&year=2027&code=R"
+    },
+    {
+     "id": "HB 535",
+     "title": "Modifies provisions relating to outdoor advertising",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB535&year=2027&code=R"
+    },
+    {
+     "id": "HB 536",
+     "title": "Authorizes the \"Missouri Disabled Veterans' Homestead Exemption\" relating to a disabled veteran residential real property assessed value exemption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB536&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3322,12 +3591,33 @@
   "127": {
    "official_name": "Brenden Kelley",
    "district": "127",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 203-C, Jefferson City MO 65101",
    "phone": "573-751-2165",
    "email": "Brenden.Kelley@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 500",
+     "title": "Modifies the minimum number of directors for insurance entities from nine to five",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB500&year=2027&code=R"
+    },
+    {
+     "id": "HB 501",
+     "title": "Amends the liability insurance coverage on habitational property from two hundred thousand to three hundred thousand dollars",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB501&year=2027&code=R"
+    },
+    {
+     "id": "HB 502",
+     "title": "Modifies provisions relating to motor vehicle safety inspections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB502&year=2027&code=R"
+    },
+    {
+     "id": "HB 503",
+     "title": "Establishes a registry of persistent domestic violence offenders within the department of public safety",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB503&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=127"
   },
@@ -3346,7 +3636,7 @@
   "129": {
    "official_name": "Will Worsham",
    "district": "129",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 235, Jefferson City MO 65101",
    "phone": "573-751-1167",
    "email": "Will.Worsham@house.mo.gov",
    "photo": "",
@@ -3425,7 +3715,7 @@
   "133": {
    "official_name": "Katelyn Zach",
    "district": "133",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 101-F, Jefferson City MO 65101",
    "phone": "573-751-0136",
    "email": "Katelyn.Zach@house.mo.gov",
    "photo": "",
@@ -3449,7 +3739,7 @@
   "135": {
    "official_name": "John Chiles",
    "district": "135",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 109-E, Jefferson City MO 65101",
    "phone": "573-751-9809",
    "email": "John.Chiles@house.mo.gov",
    "photo": "",
@@ -3528,7 +3818,13 @@
    "email": "Bob.Titus@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2369",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 569",
+     "title": "Regulates the use of AI in public schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB569&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=139"
   },
@@ -3630,6 +3926,21 @@
      "id": "HB 431",
      "title": "Modifies provisions governing candidate filing location for nonpartisan elections",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB431&year=2027&code=R"
+    },
+    {
+     "id": "HB 504",
+     "title": "Changes the law regarding firearm concealed carry permits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB504&year=2027&code=R"
+    },
+    {
+     "id": "HB 505",
+     "title": "Modifies provisions relating to the treatment of religion by public institutions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB505&year=2027&code=R"
+    },
+    {
+     "id": "HB 560",
+     "title": "Modifies guidelines for student participation in athletic contests organized by sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB560&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3648,6 +3959,11 @@
      "id": "HB 460",
      "title": "Modifies provisions relating to the confidentiality of certain case records",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB460&year=2027&code=R"
+    },
+    {
+     "id": "HB 562",
+     "title": "Establishes and modifies provisions relating to the protection of children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB562&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3656,7 +3972,7 @@
   "142": {
    "official_name": "Jeff Brown",
    "district": "142",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 410-A, Jefferson City MO 65101",
    "phone": "573-751-1490",
    "email": "Jeff.Brown@house.mo.gov",
    "photo": "",
@@ -3712,12 +4028,23 @@
   "144": {
    "official_name": "Chris Dinkins",
    "district": "144",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 303-B, Jefferson City MO 65101",
    "phone": "573-751-2112",
    "email": "Chris.Dinkins@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2022",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 510",
+     "title": "Modifies the formula to apportion mining royalties",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB510&year=2027&code=R"
+    },
+    {
+     "id": "HB 511",
+     "title": "Exempts the retail sale of food from state sales and use tax and phases out local sales and use tax on the retail sale of food over four years",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB511&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=144"
   },
@@ -3729,14 +4056,40 @@
    "email": "Bryant.Wolfin@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2525",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 570",
+     "title": "Modifies provisions relating to local sales tax law exemptions for certain resources used in manufacturing and related production activities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB570&year=2027&code=R"
+    },
+    {
+     "id": "HB 571",
+     "title": "Provides for the distribution of certain moneys for a memorial or museum dedicated to veterans in Perry County",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB571&year=2027&code=R"
+    },
+    {
+     "id": "HB 572",
+     "title": "Authorizes certain counties to opt in to an exemption from state and local sales and use tax on certain building supplies",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB572&year=2027&code=R"
+    },
+    {
+     "id": "HB 573",
+     "title": "Reduces and eliminates the personal income tax over a period of 25 years",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB573&year=2027&code=R"
+    },
+    {
+     "id": "HJR 30",
+     "title": "Modifies the definition of \"one subject\" for purposes of the bills filed by the general assembly",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR30&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=145"
   },
   "146": {
    "official_name": "Lucas Green",
    "district": "146",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 305-B, Jefferson City MO 65101",
    "phone": "573-751-6662",
    "email": "Lucas.Green@house.mo.gov",
    "photo": "",
@@ -3808,6 +4161,11 @@
      "id": "HB 481",
      "title": "Modifies provisions within the Missouri Securities Act of 2003",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB481&year=2027&code=R"
+    },
+    {
+     "id": "HB 506",
+     "title": "Modifies provisions for procurement by the office of administration",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB506&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3874,7 +4232,7 @@
   "149": {
    "official_name": "Scott Crumpecker",
    "district": "149",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 114-B, Jefferson City MO 65101",
    "phone": "573-751-4085",
    "email": "Scott.Crumpecker@house.mo.gov",
    "photo": "",
@@ -3898,7 +4256,7 @@
   "151": {
    "official_name": "Steve Jordan",
    "district": "151",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-G, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 407-A, Jefferson City MO 65101",
    "phone": "573-751-1494",
    "email": "Steve.Jordan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2527",
@@ -3943,6 +4301,11 @@
      "id": "HB 46",
      "title": "Requires a two-person crew minimum for railroad trains or light engines used in connection with the removal of freight",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB46&year=2027&code=R"
+    },
+    {
+     "id": "HB 533",
+     "title": "Prohibits the sale of cultivated meat for human consumption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB533&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3951,7 +4314,7 @@
   "152": {
    "official_name": "Jeff Shawan",
    "district": "152",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 415-B, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 412-C, Jefferson City MO 65101",
    "phone": "573-751-4039",
    "email": "Jeff.Shawan@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2089",
@@ -3966,6 +4329,36 @@
      "id": "HB 194",
      "title": "Establishes requirements for physical copies of a municipal code a municipal clerk keeps on file",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB194&year=2027&code=R"
+    },
+    {
+     "id": "HB 539",
+     "title": "Creates the Transparency in Frontier Artificial Intelligence Act",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB539&year=2027&code=R"
+    },
+    {
+     "id": "HB 540",
+     "title": "Modifies provisions relating to teacher salaries",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB540&year=2027&code=R"
+    },
+    {
+     "id": "HB 541",
+     "title": "Modifies provisions relating to taxation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB541&year=2027&code=R"
+    },
+    {
+     "id": "HB 542",
+     "title": "Modifies provisions relating to offenses involving animals",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB542&year=2027&code=R"
+    },
+    {
+     "id": "HB 543",
+     "title": "Creates provisions relating to prior authorization of health care services",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB543&year=2027&code=R"
+    },
+    {
+     "id": "HJR 27",
+     "title": "Proposes a constitutional amendment relating to certain criminal offenses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR27&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4014,7 +4407,7 @@
   "155": {
    "official_name": "Matthew Overcast",
    "district": "155",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 115-H, Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 407-B, Jefferson City MO 65101",
    "phone": "573-751-2042",
    "email": "Matthew.Overcast@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2530",
@@ -4289,6 +4682,11 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB307&year=2027&code=R"
     },
     {
+     "id": "HB 507",
+     "title": "Designates November 4th each year as \"Philip A. Wilson Renal Cell Carcinoma Day\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB507&year=2027&code=R"
+    },
+    {
      "id": "HJR 6",
      "title": "Proposes a constitutional amendment providing that retrospective laws may be enacted for civil childhood sexual abuse claims",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR6&year=2027&code=R"
@@ -4350,7 +4748,7 @@
   "159": {
    "official_name": "Joel Mace",
    "district": "159",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 405-A, Jefferson City MO 65101",
    "phone": "573-751-9801",
    "email": "Joel.Mace@house.mo.gov",
    "photo": "",
@@ -4362,7 +4760,7 @@
   "160": {
    "official_name": "Cheryle Perkins",
    "district": "160",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 400, Jefferson City MO 65101",
    "phone": "573-751-9781",
    "email": "Cheryle.Perkins@house.mo.gov",
    "photo": "",
@@ -4374,7 +4772,7 @@
   "161": {
    "official_name": "Louise Secker",
    "district": "161",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-C, Jefferson City MO 65101",
    "phone": "573-751-3791",
    "email": "Louise.Secker@house.mo.gov",
    "photo": "",
@@ -4386,7 +4784,7 @@
   "162": {
    "official_name": "Roger Koch",
    "district": "162",
-   "office": "MO House of Representatives, 201 West Capitol Avenue, Room , Jefferson City MO 65101",
+   "office": "MO House of Representatives, 201 West Capitol Avenue, Room 201-A, Jefferson City MO 65101",
    "phone": "573-751-7082",
    "email": "Roger.Koch@house.mo.gov",
    "photo": "",
@@ -4396,6 +4794,11 @@
      "id": "HB 413",
      "title": "Establishes the \"Missouri Disabled Veterans Homestead Tax Credit Act\", authorizing counties to adopt a real property tax credit for certain disabled veterans who own a homestead",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB413&year=2027&code=R"
+    },
+    {
+     "id": "HB 561",
+     "title": "Establishes a grant program to provide funds to repair and reset grave markers for deceased veterans",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB561&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4461,6 +4864,11 @@
      "url": "https://house.mo.gov/Bill.aspx?bill=HB389&year=2027&code=R"
     },
     {
+     "id": "HB 559",
+     "title": "Establishes provisions relating to multiple-occupancy restrooms or changing areas in private schools",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB559&year=2027&code=R"
+    },
+    {
      "id": "HJR 8",
      "title": "Proposes a constitutional amendment relating to modification of the constitution",
      "url": "https://house.mo.gov/Bill.aspx?bill=HJR8&year=2027&code=R"
@@ -4476,6 +4884,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-14T12:02:22+00:00",
- "updated_display": "Dec 14, 2026"
+ "updated": "2026-12-15T11:50:47+00:00",
+ "updated_display": "Dec 15, 2026"
 }
