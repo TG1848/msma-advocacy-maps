@@ -179,9 +179,14 @@
      "id": "HB 568",
      "title": "Creates provisions relating to licensure of naturopathic doctors",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB568&year=2027&code=R"
+    },
+    {
+     "id": "HB 574",
+     "title": "Modifies provisions for telecommunications providers",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB574&year=2027&code=R"
     }
    ],
-   "cosponsored": 0,
+   "cosponsored": 1,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=008"
   },
   "9": {
@@ -330,7 +335,13 @@
    "email": "Ashley.Aune@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2210",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 618",
+     "title": "Modifies provisions relating to the calculation of income tax, repealing income tax subtractions for certain capital gains",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB618&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=014"
   },
@@ -1257,6 +1268,16 @@
      "id": "HB 466",
      "title": "Exempts the retail sale of food from state sales and use tax",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB466&year=2027&code=R"
+    },
+    {
+     "id": "HB 606",
+     "title": "Modifies provisions relating to civilian review boards",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB606&year=2027&code=R"
+    },
+    {
+     "id": "HB 607",
+     "title": "Modifies provisions relating to commercial dog breeders by including hobby or show breeders in the definition of commercial breeder",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB607&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1305,6 +1326,31 @@
      "id": "HB 425",
      "title": "Modifies provisions regarding assisted reproduction under the uniform parentage act",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB425&year=2027&code=R"
+    },
+    {
+     "id": "HB 596",
+     "title": "Modifies the definition of renewable energy resources",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB596&year=2027&code=R"
+    },
+    {
+     "id": "HB 597",
+     "title": "Allows neighboring properties to share a renewable energy generation system",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB597&year=2027&code=R"
+    },
+    {
+     "id": "HB 598",
+     "title": "Modifies provisions for net metering",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB598&year=2027&code=R"
+    },
+    {
+     "id": "HB 599",
+     "title": "Modifies provisions relating to indoor air quality",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB599&year=2027&code=R"
+    },
+    {
+     "id": "HB 600",
+     "title": "Designates the first full week in May as \"Missouri Compost Awareness Week\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB600&year=2027&code=R"
     }
    ],
    "cosponsored": 1,
@@ -1488,6 +1534,11 @@
      "id": "HB 462",
      "title": "Modifies provisions relating to a graduate medical education grant program",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB462&year=2027&code=R"
+    },
+    {
+     "id": "HB 604",
+     "title": "Modifies provisions for zoning regulations for manufactured housing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB604&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1853,6 +1904,16 @@
      "id": "HB 556",
      "title": "Establishes the \"Missouri Skilled Workers Opportunity Act\" for statewide mechanical and plumbing contracting work",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB556&year=2027&code=R"
+    },
+    {
+     "id": "HB 595",
+     "title": "Establishes the MOCare Account Program and associated tax incentives",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB595&year=2027&code=R"
+    },
+    {
+     "id": "HB 605",
+     "title": "Establishes the cosmetology licensure compact",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB605&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2366,7 +2427,23 @@
    "email": "Yolonda.FountainHend@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2385",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 614",
+     "title": "Prohibits a landlord from evicting a tenant who is a veteran unless illegal conduct occurs on the premises",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB614&year=2027&code=R"
+    },
+    {
+     "id": "HB 615",
+     "title": "Designates March sixth each year as \"Kit Bond Day\" in Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB615&year=2027&code=R"
+    },
+    {
+     "id": "HB 616",
+     "title": "Establishes \"Preston's Law\" which establishes standards of conduct for law enforcement officers when conducting homicide investigations",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB616&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=085"
   },
@@ -2412,6 +2489,21 @@
      "id": "HB 375",
      "title": "Modifies provisions regarding the State Legal Expense Fund",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB375&year=2027&code=R"
+    },
+    {
+     "id": "HB 611",
+     "title": "Establishes provisions relating to a charitable organization obtaining property or property interest through a beneficiary designation",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB611&year=2027&code=R"
+    },
+    {
+     "id": "HB 612",
+     "title": "Requires all new playground areas and surfaces to comply with the 2010 ADA Standards for Accessible Design and relevant regulations issued by the United States Department of Justice",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB612&year=2027&code=R"
+    },
+    {
+     "id": "HB 613",
+     "title": "Modifies the definition of abuse for purposes of provisions prohibiting abuse against persons receiving health care services through a medical assistance program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB613&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3201,6 +3293,11 @@
      "id": "HB 483",
      "title": "Establishes the \"Missouri Statewide Sexual Assault Response Task Force\"",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB483&year=2027&code=R"
+    },
+    {
+     "id": "HB 594",
+     "title": "Amends motor vehicle  liability insurance coverage",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB594&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3226,7 +3323,78 @@
    "email": "Phil.Amato@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2378",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 576",
+     "title": "Modifies provisions relating to subsidies for adopted children",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB576&year=2027&code=R"
+    },
+    {
+     "id": "HB 577",
+     "title": "Establishes the \"AI Non-Sentience and Responsibility Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB577&year=2027&code=R"
+    },
+    {
+     "id": "HB 578",
+     "title": "Creates provisions relating to referrals to independent living facilities and long-term care facilities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB578&year=2027&code=R"
+    },
+    {
+     "id": "HB 579",
+     "title": "Modifies the time limitations for prosecutions for abuse or neglect of a child",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB579&year=2027&code=R"
+    },
+    {
+     "id": "HB 580",
+     "title": "Modifies provisions governing documents filed or recorded with the recorder of deeds",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB580&year=2027&code=R"
+    },
+    {
+     "id": "HB 581",
+     "title": "Establishes provisions relating to confidentiality designations for certain eviction actions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB581&year=2027&code=R"
+    },
+    {
+     "id": "HB 582",
+     "title": "Modifies provisions relating to commercial outdoor fireworks displays",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB582&year=2027&code=R"
+    },
+    {
+     "id": "HB 583",
+     "title": "Modifies provisions related to the \"Donated Food\" food pantry tax credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB583&year=2027&code=R"
+    },
+    {
+     "id": "HB 584",
+     "title": "Adds an associate circuit judge to the twenty-third judicial circuit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB584&year=2027&code=R"
+    },
+    {
+     "id": "HB 585",
+     "title": "Establishes notice requirements of tax credit denials before penalties are issued",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB585&year=2027&code=R"
+    },
+    {
+     "id": "HB 586",
+     "title": "Establishes the \"Missouri Terminally Ill Patient Dignity and Care Act\"",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB586&year=2027&code=R"
+    },
+    {
+     "id": "HB 587",
+     "title": "Modifies provisions relating to redevelopment plans and projects in political subdivisions involved in tax increment financing",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB587&year=2027&code=R"
+    },
+    {
+     "id": "HB 588",
+     "title": "Modifies provisions relating to termination of parental rights proceedings",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB588&year=2027&code=R"
+    },
+    {
+     "id": "HB 589",
+     "title": "Modifies provisions relating to the unlawful use of real property",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB589&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=113"
   },
@@ -3400,6 +3568,11 @@
      "id": "HB 406",
      "title": "eliminate the increase to the minimum teacher salary",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB406&year=2027&code=R"
+    },
+    {
+     "id": "HB 617",
+     "title": "Modifies provisions for fees collected by the secretary of state",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB617&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3805,6 +3978,26 @@
      "id": "HB 145",
      "title": "Modifies provisions for political subdivisions to elect to cover certain employees as public safety personnel",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB145&year=2027&code=R"
+    },
+    {
+     "id": "HB 608",
+     "title": "Establishes provisions relating to mental health evaluations upon arrest",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB608&year=2027&code=R"
+    },
+    {
+     "id": "HB 609",
+     "title": "Modifies provisions relating to enforcement of laws relating the use of electronic communication devices",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB609&year=2027&code=R"
+    },
+    {
+     "id": "HB 610",
+     "title": "Modifies provisions relating to the direct shipping of alcoholic beverages",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB610&year=2027&code=R"
+    },
+    {
+     "id": "HJR 32",
+     "title": "Proposes a constitutional amendment authorizing a disabled veteran homestead exemption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR32&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4094,7 +4287,28 @@
    "email": "Lucas.Green@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 601",
+     "title": "Modifies provisions relating to trial procedures for murder in the first degree",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB601&year=2027&code=R"
+    },
+    {
+     "id": "HB 602",
+     "title": "Modifies provisions relating to motor vehicle safety inspections",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB602&year=2027&code=R"
+    },
+    {
+     "id": "HB 603",
+     "title": "Creates provisions relating to hospital outpatient charge estimates for self-pay patients",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB603&year=2027&code=R"
+    },
+    {
+     "id": "HJR 31",
+     "title": "Proposes a constitutional amendment authorizing a disabled veteran homestead exemption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR31&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=146"
   },
@@ -4224,6 +4438,26 @@
      "id": "HB 397",
      "title": "Modifies provisions relating to controlled substances, including kratom and opioids",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB397&year=2027&code=R"
+    },
+    {
+     "id": "HB 590",
+     "title": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB590&year=2027&code=R"
+    },
+    {
+     "id": "HB 591",
+     "title": "Provides that the right to release and conditions of pretrial release shall be governed by law limited to that purpose and Missouri supreme court rule 33.01 is annulled and abrogated",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB591&year=2027&code=R"
+    },
+    {
+     "id": "HB 592",
+     "title": "Modifies provisions relating to monetary conditions of pretrial release",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB592&year=2027&code=R"
+    },
+    {
+     "id": "HB 593",
+     "title": "Modifies provisions relating to injunctions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB593&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4306,6 +4540,11 @@
      "id": "HB 533",
      "title": "Prohibits the sale of cultivated meat for human consumption",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB533&year=2027&code=R"
+    },
+    {
+     "id": "HB 575",
+     "title": "Creates provisions relating to requirements for businesses involved in activities related to nucleic acid synthesis",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB575&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -4884,6 +5123,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-15T11:50:47+00:00",
- "updated_display": "Dec 15, 2026"
+ "updated": "2026-12-16T10:58:16+00:00",
+ "updated_display": "Dec 16, 2026"
 }
