@@ -1019,6 +1019,11 @@
      "id": "HB 538",
      "title": "Establishes standards governing the use of Automated License Plate Recognition (ALPR) technology",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB538&year=2027&code=R"
+    },
+    {
+     "id": "HB 654",
+     "title": "Modifies guidelines for student participation in athletic contests organized by sex",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB654&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -1757,7 +1762,18 @@
    "email": "Carrie.Tergin@house.mo.gov",
    "photo": "",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 652",
+     "title": "Prohibits persons under eighteen years of age from using any tanning device of any tanning facility in this state",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB652&year=2027&code=R"
+    },
+    {
+     "id": "HB 653",
+     "title": "Deletes the sunset provision relating to the capitol complex tax credit",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB653&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=059"
   },
@@ -1862,7 +1878,7 @@
    "bills": [
     {
      "id": "HB 201",
-     "title": "Modifies provisions related to county collector-treasurers",
+     "title": "Modifies provisions relating to the payment of property taxes and the duties of county collector-treasurers",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB201&year=2027&code=R"
     },
     {
@@ -1877,7 +1893,7 @@
     },
     {
      "id": "HB 204",
-     "title": "Modifies provisions relating to compensation of county collectors",
+     "title": "Requires certain training costs of county collectors to be paid from the county general revenue fund",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB204&year=2027&code=R"
     },
     {
@@ -2111,6 +2127,26 @@
      "id": "HB 391",
      "title": "Establishes provisions relating to child safety on motorcycles and motortricycles",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB391&year=2027&code=R"
+    },
+    {
+     "id": "HB 645",
+     "title": "Designates June sixteenth each year as \"Roberta 'Miss Robbie' Montgomery Day\" in Missouri",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB645&year=2027&code=R"
+    },
+    {
+     "id": "HB 646",
+     "title": "Provides that the court shall not order a parent to pay child support to the other parent for reasonable or necessary expenses of the child if the parents are awarded equal time with the child",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB646&year=2027&code=R"
+    },
+    {
+     "id": "HB 647",
+     "title": "Modifies provisions relating to eligibility for MO HealthNet benefits",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB647&year=2027&code=R"
+    },
+    {
+     "id": "HJR 33",
+     "title": "Proposes a constitutional amendment authorizing a disabled veteran homestead exemption",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HJR33&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -2495,7 +2531,7 @@
     },
     {
      "id": "HB 616",
-     "title": "Establishes \"Preston's Law\" which establishes standards of conduct for law enforcement officers when conducting homicide investigations",
+     "title": "Establishes \"Preston's Law\", which establishes standards of conduct for law enforcement officers when conducting homicide investigations",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB616&year=2027&code=R"
     }
    ],
@@ -3661,6 +3697,11 @@
      "id": "HB 257",
      "title": "Establishes the Dentist and Dental Hygienist Compact",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB257&year=2027&code=R"
+    },
+    {
+     "id": "HB 644",
+     "title": "Amends provisions relating to the division of finance",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB644&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3706,6 +3747,31 @@
      "id": "HB 390",
      "title": "Establishes the \"Interstate Massage Compact\"",
      "url": "https://house.mo.gov/Bill.aspx?bill=HB390&year=2027&code=R"
+    },
+    {
+     "id": "HB 639",
+     "title": "Modifies provisions relating to advanced practice registered nurses",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB639&year=2027&code=R"
+    },
+    {
+     "id": "HB 640",
+     "title": "Allows the board of trustees of a hospital that operates a licensed ambulance service to establish an ambulance district by petition",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB640&year=2027&code=R"
+    },
+    {
+     "id": "HB 641",
+     "title": "Modifies provisions relating to the practice of applied behavior analysis",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB641&year=2027&code=R"
+    },
+    {
+     "id": "HB 642",
+     "title": "Modifies provisions relating to licensure reciprocity",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB642&year=2027&code=R"
+    },
+    {
+     "id": "HB 643",
+     "title": "Modifies the definition of covered entity for purposes of provisions prohibiting discrimination against covered entities participating in the 340B drug pricing program",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB643&year=2027&code=R"
     }
    ],
    "cosponsored": 0,
@@ -3999,7 +4065,33 @@
    "email": "Stephanie.Hein@house.mo.gov",
    "photo": "https://images.house.mo.gov/MemberPhoto.aspx?id=2363",
    "committees": [],
-   "bills": [],
+   "bills": [
+    {
+     "id": "HB 638",
+     "title": "Modifies provisions relating to sales and use tax exemptions",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB638&year=2027&code=R"
+    },
+    {
+     "id": "HB 648",
+     "title": "Modifies provisions for electioneering activities",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB648&year=2027&code=R"
+    },
+    {
+     "id": "HB 649",
+     "title": "Authorizes a tax credit to offset amounts paid on firearm safety items",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB649&year=2027&code=R"
+    },
+    {
+     "id": "HB 650",
+     "title": "Enacts provisions relating to insurance coverage for prescription insulin drugs",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB650&year=2027&code=R"
+    },
+    {
+     "id": "HB 651",
+     "title": "Requires students to provide proof of income when renewing an empowerment scholarship account",
+     "url": "https://house.mo.gov/Bill.aspx?bill=HB651&year=2027&code=R"
+    }
+   ],
    "cosponsored": 0,
    "page": "https://house.mo.gov/MemberDetails.aspx?district=136"
   },
@@ -5218,6 +5310,6 @@
   }
  },
  "senate": {},
- "updated": "2026-12-17T10:52:55+00:00",
- "updated_display": "Dec 17, 2026"
+ "updated": "2026-12-18T10:53:04+00:00",
+ "updated_display": "Dec 18, 2026"
 }
